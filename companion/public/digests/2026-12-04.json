@@ -1,0 +1,23 @@
+{
+  "generated_at": "2026-12-04T13:03:20.769392+00:00",
+  "topic_count": 1,
+  "item_count": 1,
+  "topics": [
+    {
+      "name": "Payer Litigation & Enforcement",
+      "items": [
+        {
+          "title": "$25K award gathers dust as air ambulance firm sues UnitedHealthcare - Insurance Business",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQQzAwSHBZblFQaWpGQlU4LVNxTDZ2a2xjZmw0aUV6V1o1dlg0UzZydnRsMjdmZmJXN2hHcVJpVy0zS2NLTzM3MTM1NHRtSGhxSkUyZ1IzTGIyc2t1eDZpazQtUndVVmptTjh3ZU8tdVdlU21leEszRVZxTjJDR1JLVktVZEdFU1FYclVDNmtqU0hCZzBOSUdrMVlHU1hBaEVSaGJIY3ZaR2xFWVNpd2FzNHpsdjJ2RTVqb2dYR05SUkxEeG0tR1FTS2t5MEttb1g0TXo0OURDOUc3UkllekE?oc=5",
+          "source": "Insurance Business",
+          "published": "2026-12-02T08:00:00+00:00",
+          "published_display": "Dec 02, 2026",
+          "score": 0.92,
+          "reason": "This reports a lawsuit by an air ambulance provider against UnitedHealthcare (a major national payer) involving claims payment/denial issues, which falls squarely within payer litigation and enforcement topic scope.",
+          "summary": "An air ambulance firm has filed litigation against UnitedHealthcare over a $25,000 award that remains unpaid, alleging non-compliance with a prior judgment or settlement obligation. The case involves a healthcare provider's dispute with a major national payer over claims reimbursement and payment enforcement, raising questions about UnitedHealthcare's claims-settlement practices. This type of provider-versus-payer litigation over unpaid judgments and claims handling directly impacts revenue-cycle operations, as it demonstrates enforcement challenges and collection risks when dealing with major insurers, and may signal broader payment delays or disputes affecting provider cash flow.",
+          "also": []
+        }
+      ]
+    }
+  ]
+}
