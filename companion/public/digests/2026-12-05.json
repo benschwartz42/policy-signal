@@ -1,0 +1,23 @@
+{
+  "generated_at": "2026-12-05T13:02:35.194572+00:00",
+  "topic_count": 1,
+  "item_count": 1,
+  "topics": [
+    {
+      "name": "No Surprises Act Litigation",
+      "items": [
+        {
+          "title": "Surprise Billing Nonpayment Case Against Blue Shield Moves Ahead - Bloomberg Law News",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNjJpR2hnaFgxYzJLdk1Oc0swRDlrR1NzT1h1dEZDUW1Ncm9iRFBwS2xUV0JPTUlYY2ZUUlJ0SHJKUjBjczA3X3NTenNFdTNRZmhGVG5IbUJyZlVNYVlfV3JYV0ZKWGFCc3J4Y3VQbERISjZCbXBkbm1BTG5SNXBaQUE4UFNsdTdlVWV2cGJoQ2Z0U1Qxa0tPcl9uWHFIU2FVNlg2Y2UyQlhnMkhyWUY1cENJeUZNTGlCT2c?oc=5",
+          "source": "Bloomberg Law News",
+          "published": "2026-12-02T15:21:00+00:00",
+          "published_display": "Dec 02, 2026",
+          "score": 0.75,
+          "reason": "This litigation case directly involves enforcement of No Surprises Act protections against balance billing by a major insurer, which is core to NSA implementation and enforcement, though the excerpt alone does not provide specific details about the legal claims or regulatory basis.",
+          "summary": "A surprise billing nonpayment litigation case against Blue Shield is proceeding forward, according to Bloomberg Law News. The case appears to involve enforcement of balance-billing protections under the No Surprises Act against one of the nation's largest health insurers. While specific details regarding the claims, parties, court, and timeline are not provided in the available excerpt, this litigation is directly relevant to revenue-cycle teams as it addresses enforcement of NSA protections and may set precedent for insurer compliance with surprise billing requirements. The outcome could impact how insurers handle out-of-network payment obligations and IDR processes.",
+          "also": []
+        }
+      ]
+    }
+  ]
+}
