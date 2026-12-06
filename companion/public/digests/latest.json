@@ -1,20 +1,31 @@
 {
-  "generated_at": "2026-12-05T13:02:35.194572+00:00",
+  "generated_at": "2026-12-06T13:03:07.734013+00:00",
   "topic_count": 1,
-  "item_count": 1,
+  "item_count": 2,
   "topics": [
     {
-      "name": "No Surprises Act Litigation",
+      "name": "Payer Litigation & Enforcement",
       "items": [
         {
-          "title": "Surprise Billing Nonpayment Case Against Blue Shield Moves Ahead - Bloomberg Law News",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNjJpR2hnaFgxYzJLdk1Oc0swRDlrR1NzT1h1dEZDUW1Ncm9iRFBwS2xUV0JPTUlYY2ZUUlJ0SHJKUjBjczA3X3NTenNFdTNRZmhGVG5IbUJyZlVNYVlfV3JYV0ZKWGFCc3J4Y3VQbERISjZCbXBkbm1BTG5SNXBaQUE4UFNsdTdlVWV2cGJoQ2Z0U1Qxa0tPcl9uWHFIU2FVNlg2Y2UyQlhnMkhyWUY1cENJeUZNTGlCT2c?oc=5",
-          "source": "Bloomberg Law News",
-          "published": "2026-12-02T15:21:00+00:00",
-          "published_display": "Dec 02, 2026",
-          "score": 0.75,
-          "reason": "This litigation case directly involves enforcement of No Surprises Act protections against balance billing by a major insurer, which is core to NSA implementation and enforcement, though the excerpt alone does not provide specific details about the legal claims or regulatory basis.",
-          "summary": "A surprise billing nonpayment litigation case against Blue Shield is proceeding forward, according to Bloomberg Law News. The case appears to involve enforcement of balance-billing protections under the No Surprises Act against one of the nation's largest health insurers. While specific details regarding the claims, parties, court, and timeline are not provided in the available excerpt, this litigation is directly relevant to revenue-cycle teams as it addresses enforcement of NSA protections and may set precedent for insurer compliance with surprise billing requirements. The outcome could impact how insurers handle out-of-network payment obligations and IDR processes.",
+          "title": "UnitedHealthcare AI Lawsuit (nH Predict): Medicare Advantage Denials and 42 CFR § 422.101 Rules - CASRAI",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBwdGg4NXo1b1VDWVNWRXBsaTgzVURYWm1BX1I5M0I3UC1vRlpCRThuWjB0VWhsQlpDdGp4NlhoanlabUlsaDlreE44am04bnVBLXNGdW1aU3FvMTBhNkFpd0xjWQ?oc=5",
+          "source": "CASRAI",
+          "published": "2026-11-09T08:00:00+00:00",
+          "published_display": "Nov 09, 2026",
+          "score": 0.92,
+          "reason": "This item directly addresses payer litigation involving UnitedHealthcare's use of AI (nH Predict) for Medicare Advantage claim denials, which falls squarely within the topic's coverage of payer enforcement, claims-denial suits, and Medicare Advantage regulatory compliance issues.",
+          "summary": "UnitedHealthcare faces litigation regarding its use of AI technology (nH Predict) in denying Medicare Advantage claims, with allegations that the denial practices violate 42 CFR § 422.101 rules governing Medicare Advantage plan operations. The lawsuit challenges whether the insurer's automated denial decisions comply with federal regulatory standards requiring fair and timely claims handling. This matter is significant for revenue-cycle teams because it may establish precedent on payer accountability for AI-driven claim denials and could expose widespread claim-denial practices to regulatory and legal scrutiny across the Medicare Advantage market.",
+          "also": []
+        },
+        {
+          "title": "Landsman Bill Would Require Medicare Advantage Plans to Report Benefit Use and Denials - Warren County Post",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNcnQwbTN1SnI3Sk01OGY1RTl6a2g4eFpsd1Nhc0dLbHhEa2hIVHNFRDJtTkxMeUsxSkhSYWF3RzlwUzdTMmtjX1pkUmoydFZwc1R0QVFzdkRfQ3M3Ri1VYnR5ZlNELWE4dERSNGk1MVQyNWFfbThLNHp3dUMwM2d4aC1wSENEdFFlMVdPRU9oZm5tZjdsS1pOTVUwSHJZZGY0U1VHdmtnbXNTX2NMT19QVFd1UFlTckpWUERDVG5QMzh1X0Qt?oc=5",
+          "source": "Warren County Post",
+          "published": "2026-12-06T06:07:36+00:00",
+          "published_display": "Dec 06, 2026",
+          "score": 0.78,
+          "reason": "Proposed legislation requiring Medicare Advantage payers to report benefit denials represents regulatory enforcement action targeting payer practices, directly impacting how payers manage claims and denials that affect revenue-cycle operations.",
+          "summary": "Representative Earl Landsman has introduced legislation requiring Medicare Advantage plans to report detailed data on benefit use and claim denials to CMS and the public. The bill aims to increase transparency and accountability in MA plan decision-making by mandating standardized reporting of denial rates and reasons. This regulatory requirement would directly affect payer operational and administrative processes for denials management and could expose patterns of denials that revenue-cycle teams need to monitor and appeal. The measure reflects growing enforcement pressure on Medicare Advantage insurers regarding claims-handling practices and denial patterns.",
           "also": []
         }
       ]
