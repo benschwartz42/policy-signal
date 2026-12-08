@@ -1,31 +1,58 @@
 {
-  "generated_at": "2026-12-06T13:03:07.734013+00:00",
-  "topic_count": 1,
-  "item_count": 2,
+  "generated_at": "2026-12-08T13:03:10.813147+00:00",
+  "topic_count": 2,
+  "item_count": 4,
   "topics": [
+    {
+      "name": "No Surprises Act Litigation",
+      "items": [
+        {
+          "title": "Share of out-of-network surprise billing disputes initiated through the federal IDR process for emergency or non-emergency services, by outcome, 2023 Q1-2024 Q2 - Peterson-KFF Health System Tracker",
+          "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxQY2ZqQ1hZZklBd0Rqb3UwT1lMSGljTmRNZXN3U21Ka1FnMmU3Qm1wa2Jmalg2T0ZlRF9aWnFzNC04eVB2ZXZyM1JVd3JjYlVEbTgtbW5ELTZQRG81Y2RmVVVnOTgzVUpTYlZtMnIzYnFwX0lwODJXODFCTEZ5TUxfQ0JsU0tHajNReFVLWHZhY1UtRkltbDlWbWtPSXR5LU91MWxzeEluVHVUNkpRNzFsQXdnSHBUUHpvaG1ReHFfbFlocHFOWVFXUmtFUEVsVmpBM1NvNWx5MVhLOEJmenNpd2RuVTdLNmgySjNoZ1hoSWJXUzRVNlM1OWdIUEhtQ0MySEprN1RRSDVQM0tNWmY2T1E1ZUZSYXhNblRXUXRZMDNpM2h6RHZIeGhoVjJadmNnOFkycmpnNTFlX0VWWmdQSVZRZUM?oc=5",
+          "source": "Peterson-KFF Health System Tracker",
+          "published": "2026-12-06T16:40:55+00:00",
+          "published_display": "Dec 06, 2026",
+          "score": 0.85,
+          "reason": "This item provides concrete data on No Surprises Act IDR process outcomes and dispute volumes, directly tracking implementation metrics that are critical for revenue-cycle teams managing surprise billing and dispute resolution.",
+          "summary": "The Peterson-KFF Health System Tracker released data on out-of-network surprise billing disputes processed through the federal Independent Dispute Resolution (IDR) process from Q1 2023 through Q2 2024, breaking down outcomes for both emergency and non-emergency services. The data tracks the volume and resolution patterns of disputes initiated under the No Surprises Act's IDR mechanism, providing revenue-cycle teams with empirical benchmarks on how the federal dispute resolution process is functioning in practice. This information is relevant for understanding IDR trends, dispute resolution rates, and the practical impact of the Act's implementation across the healthcare system.",
+          "also": []
+        }
+      ]
+    },
     {
       "name": "Payer Litigation & Enforcement",
       "items": [
         {
-          "title": "UnitedHealthcare AI Lawsuit (nH Predict): Medicare Advantage Denials and 42 CFR § 422.101 Rules - CASRAI",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBwdGg4NXo1b1VDWVNWRXBsaTgzVURYWm1BX1I5M0I3UC1vRlpCRThuWjB0VWhsQlpDdGp4NlhoanlabUlsaDlreE44am04bnVBLXNGdW1aU3FvMTBhNkFpd0xjWQ?oc=5",
-          "source": "CASRAI",
-          "published": "2026-11-09T08:00:00+00:00",
-          "published_display": "Nov 09, 2026",
+          "title": "Legal battle between Fairview and UnitedHealthcare rages over Medicare listings - Star Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPb3EweTZIcC1oOFh3UkZjOHhnTTRRVXlJNFRNZ1g1Q2k3ZENLOVhpSFlpUi1iT3EyRF9TZi0zM2EtYlE2RU5aYkFRd3VfWjV2WFRUYzZwem9VVjEzSWliaEc0OUJfTjNmZUtaS2UwbVFuWlU0MlNtdkVHd3ZfdXRTNEFieUpwMXJMc0JWZnp3UjFZRmhNMmVGTTM5TWhid1ltbmZlb1F1TGZoX3hWY1c2RjJhZ2NjWDlE?oc=5",
+          "source": "Star Tribune",
+          "published": "2026-12-08T12:00:00+00:00",
+          "published_display": "Dec 08, 2026",
           "score": 0.92,
-          "reason": "This item directly addresses payer litigation involving UnitedHealthcare's use of AI (nH Predict) for Medicare Advantage claim denials, which falls squarely within the topic's coverage of payer enforcement, claims-denial suits, and Medicare Advantage regulatory compliance issues.",
-          "summary": "UnitedHealthcare faces litigation regarding its use of AI technology (nH Predict) in denying Medicare Advantage claims, with allegations that the denial practices violate 42 CFR § 422.101 rules governing Medicare Advantage plan operations. The lawsuit challenges whether the insurer's automated denial decisions comply with federal regulatory standards requiring fair and timely claims handling. This matter is significant for revenue-cycle teams because it may establish precedent on payer accountability for AI-driven claim denials and could expose widespread claim-denial practices to regulatory and legal scrutiny across the Medicare Advantage market.",
+          "reason": "This is a direct litigation dispute between a major provider (Fairview) and a large payer (UnitedHealthcare) involving Medicare contracting and network listing practices, which falls squarely within payer litigation and enforcement topic scope.",
+          "summary": "Fairview Health Services and UnitedHealthcare are engaged in an ongoing legal battle concerning Medicare provider listings and network status determinations. The dispute centers on how UnitedHealthcare lists Fairview facilities in Medicare Advantage plans, which directly impacts provider reimbursement and patient access. This litigation is relevant to revenue-cycle teams because network status and payer listing decisions affect claim adjudication, payment rates, and out-of-network claim management for affected providers and their patients.",
           "also": []
         },
         {
-          "title": "Landsman Bill Would Require Medicare Advantage Plans to Report Benefit Use and Denials - Warren County Post",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNcnQwbTN1SnI3Sk01OGY1RTl6a2g4eFpsd1Nhc0dLbHhEa2hIVHNFRDJtTkxMeUsxSkhSYWF3RzlwUzdTMmtjX1pkUmoydFZwc1R0QVFzdkRfQ3M3Ri1VYnR5ZlNELWE4dERSNGk1MVQyNWFfbThLNHp3dUMwM2d4aC1wSENEdFFlMVdPRU9oZm5tZjdsS1pOTVUwSHJZZGY0U1VHdmtnbXNTX2NMT19QVFd1UFlTckpWUERDVG5QMzh1X0Qt?oc=5",
-          "source": "Warren County Post",
-          "published": "2026-12-06T06:07:36+00:00",
-          "published_display": "Dec 06, 2026",
+          "title": "House passes Medicare Advantage prior authorization reform after 7-year push; AAO urges the Senate to act - Ophthalmology Times",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNbElabEMxTzFwLTE5RzR1NS1PMVhlajFSNUJGTzh5TnFwczY4R2FabmIyOTVRejQtU2N0bDAwRElHTF9wTEIyMG5lUVJPcXdHMk5OWVV5b2lBcmRmbUVFemRBU2g5ZE9JRFYtNmlXVzFtZlBOV2RJS0RGWmo4cjdvTnh4MXg5QksxNjBjQm1oVzNsZ0hGWmNVMDlPUkpuU3F5S1c5akFMYmRUZ25xUVNaVFRuT0RCZ3llRFdVaUV5eXkwb1pTcWlOdmRoanYtZUpyMnNSRzNFbFg4YjJF?oc=5",
+          "source": "Ophthalmology Times",
+          "published": "2026-12-07T18:04:31+00:00",
+          "published_display": "Dec 07, 2026",
           "score": 0.78,
-          "reason": "Proposed legislation requiring Medicare Advantage payers to report benefit denials represents regulatory enforcement action targeting payer practices, directly impacting how payers manage claims and denials that affect revenue-cycle operations.",
-          "summary": "Representative Earl Landsman has introduced legislation requiring Medicare Advantage plans to report detailed data on benefit use and claim denials to CMS and the public. The bill aims to increase transparency and accountability in MA plan decision-making by mandating standardized reporting of denial rates and reasons. This regulatory requirement would directly affect payer operational and administrative processes for denials management and could expose patterns of denials that revenue-cycle teams need to monitor and appeal. The measure reflects growing enforcement pressure on Medicare Advantage insurers regarding claims-handling practices and denial patterns.",
+          "reason": "This item reports legislative action to reform Medicare Advantage prior authorization practices, which is a payer policy that directly affects revenue-cycle operations and claims processing, though it is prospective regulation rather than litigation or enforcement.",
+          "summary": "The House of Representatives passed Medicare Advantage prior authorization reform legislation after a seven-year advocacy effort, with the American Academy of Ophthalmology calling on the Senate to advance the measure. Prior authorization requirements imposed by Medicare Advantage plans create administrative burden and payment delays for providers; this reform addresses a payer policy that materially impacts revenue-cycle workflows. The legislation targets MA plan prior authorization processes, which have been a source of provider friction and claims delays. Senate action is now required for the bill to become law. This development is significant for revenue-cycle teams because streamlined prior authorization could reduce administrative costs, improve claim approval timelines, and decrease denials related to authorization requirements.",
+          "also": []
+        },
+        {
+          "title": "Oscar Health drops its ACA lawsuit after CMS gives some eligible immigrants more time to restore tax credits - Medical Daily",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQV0xKeWIwZmFqVThJelUyNGJWWEVxbGU3c1NXTHBQS0xicGF4U2hidmY0NWk0SW9QMmlfQ1VfcDlqRlVZdk85MnRLZlMxSHlnYURFWmFvVWViZ2F5QnNTSUJpaXAtWGNSeFh5QWZNS0poRW1QYVVsVlVITEM3OXZ1b2lYWG45RS1xMklyUDhsMXBNVU52VkZrSVdybw?oc=5",
+          "source": "Medical Daily",
+          "published": "2026-12-08T01:57:52+00:00",
+          "published_display": "Dec 08, 2026",
+          "score": 0.72,
+          "reason": "Oscar Health's withdrawal of ACA litigation following a CMS regulatory action directly involves payer litigation and enforcement, meeting the topic's focus on lawsuits and regulatory actions involving health insurers.",
+          "summary": "Oscar Health withdrew its lawsuit against the federal government after the Centers for Medicare & Medicaid Services (CMS) granted certain eligible immigrants an extended deadline to restore their Advanced Premium Tax Credit (APTC) eligibility. The payer had challenged CMS's decision to provide additional time for immigrants to reinstate tax credits following coverage lapses. This regulatory resolution affects Oscar Health's ability to challenge CMS policy determinations on consumer eligibility and tax credit restoration processes, which impact enrollment and revenue-cycle operations for health insurers participating in ACA marketplaces.",
           "also": []
         }
       ]
