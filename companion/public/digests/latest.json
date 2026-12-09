@@ -1,58 +1,20 @@
 {
-  "generated_at": "2026-12-08T13:03:10.813147+00:00",
-  "topic_count": 2,
-  "item_count": 4,
+  "generated_at": "2026-12-09T13:02:57.748640+00:00",
+  "topic_count": 1,
+  "item_count": 1,
   "topics": [
     {
       "name": "No Surprises Act Litigation",
       "items": [
         {
-          "title": "Share of out-of-network surprise billing disputes initiated through the federal IDR process for emergency or non-emergency services, by outcome, 2023 Q1-2024 Q2 - Peterson-KFF Health System Tracker",
-          "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxQY2ZqQ1hZZklBd0Rqb3UwT1lMSGljTmRNZXN3U21Ka1FnMmU3Qm1wa2Jmalg2T0ZlRF9aWnFzNC04eVB2ZXZyM1JVd3JjYlVEbTgtbW5ELTZQRG81Y2RmVVVnOTgzVUpTYlZtMnIzYnFwX0lwODJXODFCTEZ5TUxfQ0JsU0tHajNReFVLWHZhY1UtRkltbDlWbWtPSXR5LU91MWxzeEluVHVUNkpRNzFsQXdnSHBUUHpvaG1ReHFfbFlocHFOWVFXUmtFUEVsVmpBM1NvNWx5MVhLOEJmenNpd2RuVTdLNmgySjNoZ1hoSWJXUzRVNlM1OWdIUEhtQ0MySEprN1RRSDVQM0tNWmY2T1E1ZUZSYXhNblRXUXRZMDNpM2h6RHZIeGhoVjJadmNnOFkycmpnNTFlX0VWWmdQSVZRZUM?oc=5",
-          "source": "Peterson-KFF Health System Tracker",
-          "published": "2026-12-06T16:40:55+00:00",
-          "published_display": "Dec 06, 2026",
+          "title": "Federal Agencies Release Interim Final Surprise Billing Regulations - Legal 500",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQNDM1UzlKWl9KbEhrdGp1aXBzcHNWYm1USmV6WTI2bkd3cEdjcG0zNzBZS19YcjNSZFVzeVppeDFjcDVLY2N1YlJqNWlWQmw5QmhtbEZycE1qWTJWd05nRXBnYVJXUmZuM3RVRURuc3VMbVVTQ0xKckRIT25qNW5oU0IzUk1YaTNJcm9yN1NkWHFFMHBpUmJXNjZCdjVLZUpiZHMwV2NhSmlJSENIRjQzUmdJakdqbi1oQ2I3QXhiQnl5QzFxOGplSU92U0lGdkVGRk9v?oc=5",
+          "source": "Legal 500",
+          "published": "2026-12-02T09:46:02+00:00",
+          "published_display": "Dec 02, 2026",
           "score": 0.85,
-          "reason": "This item provides concrete data on No Surprises Act IDR process outcomes and dispute volumes, directly tracking implementation metrics that are critical for revenue-cycle teams managing surprise billing and dispute resolution.",
-          "summary": "The Peterson-KFF Health System Tracker released data on out-of-network surprise billing disputes processed through the federal Independent Dispute Resolution (IDR) process from Q1 2023 through Q2 2024, breaking down outcomes for both emergency and non-emergency services. The data tracks the volume and resolution patterns of disputes initiated under the No Surprises Act's IDR mechanism, providing revenue-cycle teams with empirical benchmarks on how the federal dispute resolution process is functioning in practice. This information is relevant for understanding IDR trends, dispute resolution rates, and the practical impact of the Act's implementation across the healthcare system.",
-          "also": []
-        }
-      ]
-    },
-    {
-      "name": "Payer Litigation & Enforcement",
-      "items": [
-        {
-          "title": "Legal battle between Fairview and UnitedHealthcare rages over Medicare listings - Star Tribune",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPb3EweTZIcC1oOFh3UkZjOHhnTTRRVXlJNFRNZ1g1Q2k3ZENLOVhpSFlpUi1iT3EyRF9TZi0zM2EtYlE2RU5aYkFRd3VfWjV2WFRUYzZwem9VVjEzSWliaEc0OUJfTjNmZUtaS2UwbVFuWlU0MlNtdkVHd3ZfdXRTNEFieUpwMXJMc0JWZnp3UjFZRmhNMmVGTTM5TWhid1ltbmZlb1F1TGZoX3hWY1c2RjJhZ2NjWDlE?oc=5",
-          "source": "Star Tribune",
-          "published": "2026-12-08T12:00:00+00:00",
-          "published_display": "Dec 08, 2026",
-          "score": 0.92,
-          "reason": "This is a direct litigation dispute between a major provider (Fairview) and a large payer (UnitedHealthcare) involving Medicare contracting and network listing practices, which falls squarely within payer litigation and enforcement topic scope.",
-          "summary": "Fairview Health Services and UnitedHealthcare are engaged in an ongoing legal battle concerning Medicare provider listings and network status determinations. The dispute centers on how UnitedHealthcare lists Fairview facilities in Medicare Advantage plans, which directly impacts provider reimbursement and patient access. This litigation is relevant to revenue-cycle teams because network status and payer listing decisions affect claim adjudication, payment rates, and out-of-network claim management for affected providers and their patients.",
-          "also": []
-        },
-        {
-          "title": "House passes Medicare Advantage prior authorization reform after 7-year push; AAO urges the Senate to act - Ophthalmology Times",
-          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNbElabEMxTzFwLTE5RzR1NS1PMVhlajFSNUJGTzh5TnFwczY4R2FabmIyOTVRejQtU2N0bDAwRElHTF9wTEIyMG5lUVJPcXdHMk5OWVV5b2lBcmRmbUVFemRBU2g5ZE9JRFYtNmlXVzFtZlBOV2RJS0RGWmo4cjdvTnh4MXg5QksxNjBjQm1oVzNsZ0hGWmNVMDlPUkpuU3F5S1c5akFMYmRUZ25xUVNaVFRuT0RCZ3llRFdVaUV5eXkwb1pTcWlOdmRoanYtZUpyMnNSRzNFbFg4YjJF?oc=5",
-          "source": "Ophthalmology Times",
-          "published": "2026-12-07T18:04:31+00:00",
-          "published_display": "Dec 07, 2026",
-          "score": 0.78,
-          "reason": "This item reports legislative action to reform Medicare Advantage prior authorization practices, which is a payer policy that directly affects revenue-cycle operations and claims processing, though it is prospective regulation rather than litigation or enforcement.",
-          "summary": "The House of Representatives passed Medicare Advantage prior authorization reform legislation after a seven-year advocacy effort, with the American Academy of Ophthalmology calling on the Senate to advance the measure. Prior authorization requirements imposed by Medicare Advantage plans create administrative burden and payment delays for providers; this reform addresses a payer policy that materially impacts revenue-cycle workflows. The legislation targets MA plan prior authorization processes, which have been a source of provider friction and claims delays. Senate action is now required for the bill to become law. This development is significant for revenue-cycle teams because streamlined prior authorization could reduce administrative costs, improve claim approval timelines, and decrease denials related to authorization requirements.",
-          "also": []
-        },
-        {
-          "title": "Oscar Health drops its ACA lawsuit after CMS gives some eligible immigrants more time to restore tax credits - Medical Daily",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQV0xKeWIwZmFqVThJelUyNGJWWEVxbGU3c1NXTHBQS0xicGF4U2hidmY0NWk0SW9QMmlfQ1VfcDlqRlVZdk85MnRLZlMxSHlnYURFWmFvVWViZ2F5QnNTSUJpaXAtWGNSeFh5QWZNS0poRW1QYVVsVlVITEM3OXZ1b2lYWG45RS1xMklyUDhsMXBNVU52VkZrSVdybw?oc=5",
-          "source": "Medical Daily",
-          "published": "2026-12-08T01:57:52+00:00",
-          "published_display": "Dec 08, 2026",
-          "score": 0.72,
-          "reason": "Oscar Health's withdrawal of ACA litigation following a CMS regulatory action directly involves payer litigation and enforcement, meeting the topic's focus on lawsuits and regulatory actions involving health insurers.",
-          "summary": "Oscar Health withdrew its lawsuit against the federal government after the Centers for Medicare & Medicaid Services (CMS) granted certain eligible immigrants an extended deadline to restore their Advanced Premium Tax Credit (APTC) eligibility. The payer had challenged CMS's decision to provide additional time for immigrants to reinstate tax credits following coverage lapses. This regulatory resolution affects Oscar Health's ability to challenge CMS policy determinations on consumer eligibility and tax credit restoration processes, which impact enrollment and revenue-cycle operations for health insurers participating in ACA marketplaces.",
+          "reason": "The item directly addresses interim final rulemaking on surprise billing regulations by federal agencies, which is core to No Surprises Act implementation and regulatory developments that affect revenue-cycle operations.",
+          "summary": "Federal agencies released interim final regulations implementing surprise billing protections under the No Surprises Act. The regulations establish requirements for balance-billing protections, provider networks, and surprise billing notifications that healthcare organizations must comply with. Revenue-cycle teams are directly affected as these rules govern billing processes, claim handling, and patient payment obligations for out-of-network and emergency services. The interim final rule status indicates the regulations are effective immediately while remaining open for public comment, requiring prompt operational adjustments to billing systems and policies.",
           "also": []
         }
       ]
