@@ -1,37 +1,38 @@
 {
-  "generated_at": "2026-12-10T13:03:03.602495+00:00",
-  "topic_count": 2,
+  "generated_at": "2026-12-11T13:02:48.210097+00:00",
+  "topic_count": 1,
   "item_count": 2,
   "topics": [
-    {
-      "name": "Federal IDR",
-      "items": [
-        {
-          "title": "Report Challenges Early Analyses of IDR Costs - HealthLeaders Media",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdlRRajh4QW1QbGdxX2Qxdno5T05LczhVTUhPZjNyMWpyTVY1a1FrRnZwbC1iN21CMEdLMHM0Q3g5VWdPVXJWZFBmZFZ3RGJKVUYteTRjYTViU3Mza2lLZW9iR2Zvd2NkTU14dzdRcnhEZkZCdEZzM0xjNWtnTmVPeWF2ejB6S3pqTU1LbkJUWXpSazFqNmc?oc=5",
-          "source": "HealthLeaders Media",
-          "published": "2026-12-09T08:00:00+00:00",
-          "published_display": "Dec 09, 2026",
-          "score": 0.72,
-          "reason": "The item directly addresses IDR costs and challenges to analytical interpretations of the federal IDR process, which is substantive to revenue-cycle operations, though the excerpt alone does not reveal specific operational rule changes, fee amounts, or procedural updates.",
-          "summary": "A report challenges early cost analyses related to the federal Independent Dispute Resolution (IDR) process under the No Surprises Act. This is relevant to healthcare revenue-cycle teams because IDR costs—including administrative and certified-IDRE fees—directly impact the economics of out-of-network payment dispute arbitration and budgeting for dispute resolution programs. The report's findings may inform how payers and providers assess the financial burden and feasibility of the IDR process, though the specific cost figures, agency responses, and operational implications require review of the full report.",
-          "also": []
-        }
-      ]
-    },
     {
       "name": "Payer Litigation & Enforcement",
       "items": [
         {
-          "title": "AdventHealth sues Cigna of Colorado, alleging insurer shorted its hospitals $19 million - The Denver Post",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdEdEMEdSakt6N3p5dHNCVENQOTI2RllHZ3UwZWJmR2FJUDVFeWJ4UVFTTGIxbGRJU2tQTmFYdFFsel9fUm5aaDV2SkFsMmMyUHFZSURBWTZTME1FUmJSSm1mM1RxYlV2blNHc21nUlpxXy1JT0ZBWWpzRDNUSXQtTXVybU1veVJGSnN6Y09rSlJhalBPYTVB?oc=5",
-          "source": "The Denver Post",
-          "published": "2026-12-10T11:00:39+00:00",
+          "title": "AdventHealth Sues Cigna Over $19.3 Million in Alleged Hospital Underpayments in Colorado - Spectrum Magazine",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPME5Vak1BNlJtRWQzNkNGcEFYLUNrZGtnMjh0LTVKYzY4bW5BeDVzMUZHMFNrZ1ZUejk3RWRub3BkOHcxZnJaOVM1b2htNl9KbVFWSFM0TkdkbllidzlTLWhXd1BIdkpJMEFMbGZUdmhVemVKNHVUdGNOZ0h1ckx4b1VHTTNzaHdUWVE1dWJUWHZwUQ?oc=5",
+          "source": "Spectrum Magazine",
+          "published": "2026-12-10T19:22:59+00:00",
           "published_display": "Dec 10, 2026",
           "score": 0.95,
-          "reason": "This is a provider lawsuit against a major payer (Cigna) alleging claims underpayment/shorting, which directly falls within the litigation and enforcement topic scope for payer-provider disputes.",
-          "summary": "AdventHealth has filed a lawsuit against Cigna of Colorado, claiming the insurer underpaid its hospitals by approximately $19 million. The suit alleges systematic payment shortfalls by the payer to the health system's facilities. This provider-payer litigation is relevant to revenue-cycle teams as it reflects claims-payment disputes and potential downcoding or reimbursement reduction practices by a major national insurer that may affect other provider organizations.",
+          "reason": "This is a provider lawsuit against a major payer (Cigna) alleging underpayment, which directly falls under payer litigation involving claims-denial and underpayment disputes that impact revenue-cycle operations.",
+          "summary": "AdventHealth has filed a lawsuit against Cigna alleging $19.3 million in underpayments for hospital services provided to Cigna members in Colorado. The suit represents a provider-initiated claim of systematic underpayment by a major national payer and directly affects revenue-cycle teams' claims management and payment reconciliation processes. Such litigation over disputed payment rates is common in provider-payer disputes and may influence contract negotiations and payment policies across other Colorado facilities. The case outcome could establish precedent for how underpayment disputes are adjudicated and affect Cigna's reimbursement practices regionally.",
           "also": []
+        },
+        {
+          "title": "21% of Medicare Advantage denials for advanced imaging overturned by independent review - Radiology Business",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNSzR4aHJvZTIxd0tuTGZ0LTBMLTBXVVpKNHYtaXh5MElOUFItSHV0ckxtemJ3OXE2SFhzQVZqY1VVVkFXbnQ1WWZ2N01RdDNhdUtTczdDY2J3OGtUNDA5SUNVYlFDV00xYV9pQzJhdjJjNi1jUTQ4Nk1jMjlZTXdUTXQ0WnlHM19sYkpzaV81TGZGbjZPek9rZGxBNTVjYVVBLWNRSjNfa3d1OWZaQURTaDdsOWpETGNiaDZRZGxhZ2FDaDNwMEJZamZZVkIwd09DNHg0SFlMMEQ1ZEY4QVJtWkYtN0x0bFVi?oc=5",
+          "source": "Radiology Business",
+          "published": "2026-12-11T12:47:44+00:00",
+          "published_display": "Dec 11, 2026",
+          "score": 0.85,
+          "reason": "This item reports on Medicare Advantage payer claims-denial patterns and independent review outcomes, which directly relates to payer enforcement and claims-denial practices affecting provider revenue cycle operations.",
+          "summary": "A Radiology Business report finds that 21% of Medicare Advantage denials for advanced imaging procedures are overturned upon independent review, indicating a significant rate of improper initial denials by MA plans. This data reveals a systematic pattern of claims denials that affects provider revenue realization and cash flow, as patients and providers must pursue appeals to recover payment for medically necessary services. The finding is relevant to revenue-cycle teams because it documents payer-side claims-denial practices and demonstrates that independent review mechanisms overturn substantial portions of these denials, suggesting opportunities and processes for providers to recover denied claims through formal appeals.",
+          "also": [
+            {
+              "title": "Important Federal IDR Operational Updates Continue To Be Implemented This Month - Legal 500",
+              "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQZzFBN2VvUVlsWkVUak54MURjMnNvVVRmblZkUHphMWNscXp0SlBMQ1kzQjZJU2lHZ19POGd4dUdFY3pCa2FEeC1iSmQ4Vjlrd1ZJZzE4SjJyMGNiNDZQdGJQZzVKVmhSOFhkVjMzaDlDZUpSUU9xbnR0VHFGZS1ZbTh6RzU2SGV4Q09FUk91cll4WVhNWmd0Q05qcmlqRndWWG9VeGRhY2pscVVReVFyR29RN2UxOU43MTQ0dV90eU10RHJQUFVRbzVaVVN3cWQ3RmJnQVQtVWFMdFJFNnQxR3l2Y3pTZw?oc=5",
+              "source": "Legal 500"
+            }
+          ]
         }
       ]
     }
