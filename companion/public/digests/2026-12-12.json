@@ -1,0 +1,39 @@
+{
+  "generated_at": "2026-12-12T13:02:47.624699+00:00",
+  "topic_count": 2,
+  "item_count": 2,
+  "topics": [
+    {
+      "name": "No Surprises Act Litigation",
+      "items": [
+        {
+          "title": "No Surprises Act Enters A New Phase: What Employers And Group Health Plans Need To Know About The 2026 IDR Rules - Legal 500",
+          "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNc0V6RGwxbDlZZUIyaXNUNDdNWmpSSHZmSWZLSVU0RF8wbl9hVzl4YlN0ZHQ5MHpQbXZxUWhwaFFuQndFXzl0eV9MUE5BWmgxbWFJdkJITjI2RFJmWnNzLVAzSE0teGdSaDRWdEMzWmFuY2pSNjFHMXJETnJndm9WcHEzU1Y3aURGN25VMUtCNGJzR2MwaFZQbFRtaTZ6eDZlMTVRVkhBTE9mbHZyN0UyQmdOSEUxbVU2ejI0LW5fMGFPeHhsTlhEMlBjNTFMbTVDQm5yRExsVGtXbm9hcVhMd01selRESkRXeGtxeUpGTVdaRlZvQnVkeWlWdHdibndkVlZQUEJGOFNYQWFqRkE?oc=5",
+          "source": "Legal 500",
+          "published": "2026-12-11T18:21:22+00:00",
+          "published_display": "Dec 11, 2026",
+          "score": 0.85,
+          "reason": "The item directly addresses 2026 IDR (Independent Dispute Resolution) rule updates under the No Surprises Act, which is a core regulatory change affecting revenue-cycle operations for employers and group health plans.",
+          "summary": "Legal 500 published guidance on the No Surprises Act's transition into a new phase, specifically covering 2026 IDR (Independent Dispute Resolution) rules that employers and group health plans must prepare for. The article provides updated compliance requirements related to the IDR process, a key mechanism under the No Surprises Act for resolving out-of-network payment disputes. Revenue-cycle teams managing self-funded and insured plans need to understand these rule changes to ensure proper claims adjudication and payment processing for disputed services. The 2026 effective date signals upcoming operational adjustments to IDR workflows and documentation requirements.",
+          "also": []
+        }
+      ]
+    },
+    {
+      "name": "Payer Litigation & Enforcement",
+      "items": [
+        {
+          "title": "CVS Health, Cigna can move ahead with suit over Tennessee PBM law - BenefitsPRO",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYW4wZGtnbW8wX0RCeHlMU0I5RWFUVHluaEJsRWdBMHh6R0xvR3BXS3hkN0drbms4SXlWMDFQQUE5amMwQjhYWUkxXzBodHNtZmhuTTZ5WXMtVTR2bi1PLUgxa3NRcFFWUllJX2ZITm51UHl3UERHRjgzWHlEbUM5TjNpRl9TaGRmYUYyZ08xSEFYZFN4eEpXb2doMFFEWXVYN2c?oc=5",
+          "source": "BenefitsPRO",
+          "published": "2026-12-11T23:02:36+00:00",
+          "published_display": "Dec 11, 2026",
+          "score": 0.92,
+          "reason": "This reports litigation involving a major payer (Cigna, part of CVS Health) challenging a state law regulating PBM practices, which directly impacts payer regulatory enforcement and state-level payer policy constraints.",
+          "summary": "CVS Health and Cigna have been permitted to proceed with a lawsuit challenging Tennessee's pharmacy benefit manager (PBM) regulation law. The case involves payer entities challenging state legislative restrictions on PBM operations and practices. This litigation is relevant to revenue-cycle teams as PBM regulatory restrictions and payer enforcement actions can affect pharmacy reimbursement rates, claims processing, and network participation terms. The outcome could influence how Tennessee and other states regulate payer pharmacy operations and directly impact claim adjudication processes for pharmacy services.",
+          "also": []
+        }
+      ]
+    }
+  ]
+}
