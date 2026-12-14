@@ -1,0 +1,39 @@
+{
+  "generated_at": "2026-12-14T13:03:03.348172+00:00",
+  "topic_count": 2,
+  "item_count": 2,
+  "topics": [
+    {
+      "name": "No Surprises Act Litigation",
+      "items": [
+        {
+          "title": "Arizona health premiums soar in 2027. Insurer blames No Surprises Act - Arizona Daily Star",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWV92Z0xoU3hqS2NOcUlQUVB1Y01iei1HdEJmWGdqWVhXdEtDNVlwRWN0RGRQaS1GV2NTRlgzR1BoTDIyeUxWUEFoNjJfYXdWLUgtNEtvRGtaa2dHZkc4UFVaRmdNTXdhMThUcGFmOEJJV3U1ak1pdFVPek5GN05lVk5kTTRQLXlXM1l6T0ZWUEJHR0ctRjRZSzVJZmEzQQ?oc=5",
+          "source": "Arizona Daily Star",
+          "published": "2026-12-13T12:00:00+00:00",
+          "published_display": "Dec 13, 2026",
+          "score": 0.72,
+          "reason": "The item addresses No Surprises Act implementation and its concrete financial impact on insurance premiums, though it appears to be an insurer's claim about causation rather than litigation or regulatory action.",
+          "summary": "An Arizona insurer has attributed significant 2027 health insurance premium increases to costs associated with implementing the No Surprises Act, which mandates balance-billing protections and the Independent Dispute Resolution process. The claim connects the federal law's operational requirements—particularly IDR administration and reduced out-of-network revenue—to rising premiums for Arizona consumers. This development is relevant to revenue-cycle teams as it demonstrates how No Surprises Act compliance costs are being passed to payers and ultimately to plan enrollees, potentially affecting claims processing, IDR participation, and network economics.",
+          "also": []
+        }
+      ]
+    },
+    {
+      "name": "Payer Litigation & Enforcement",
+      "items": [
+        {
+          "title": "Blue Cross Blue Shield Agrees To Pay $2.8 Billion Settlement In Antitrust Case - Legal 500",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQb2hobjVZNU5jdlVpWUdoRTZEeGYyaTJuYWRnTVNibTB0RnprWWFoYWNKY3BlbGx3aE1lLTB1UWY4QzVoaWMtdlFYMUpyVVBBWDVXVXVxSmlPWHlkY2RzSnBVQkZINDhLVGRpWnpTbGptVm1SWDhMb0wxWXduV284S29VUndHRUtjVm1yZWp3U3BZWEI2RDZMUWdubGpHN1RXbzRWaEt3cjZMMm85X2o0ZTF4Q0pXNm04cTZRN1FnLUlVS0JTUWRpMWdmZWYtNXpQRGlEREVBcFdEaF9RNkNjVjhkNmRrYU5Ua2Rj?oc=5",
+          "source": "Legal 500",
+          "published": "2026-11-27T17:37:30+00:00",
+          "published_display": "Nov 27, 2026",
+          "score": 0.95,
+          "reason": "This reports a major settlement involving Blue Cross Blue Shield (a major BCBS payer) in an antitrust enforcement action, which directly falls under payer litigation and regulatory enforcement covered by the topic definition.",
+          "summary": "Blue Cross Blue Shield has agreed to pay $2.8 billion to settle an antitrust case, representing a significant regulatory enforcement action against one of the nation's largest payers. The settlement resolves allegations of anticompetitive conduct by the BCBS entity. This outcome affects payer behavior, market dynamics, and potentially impacts provider contracting and reimbursement practices. For revenue-cycle teams, the settlement underscores ongoing regulatory scrutiny of payer practices and may influence how payers structure their policies and provider relationships going forward.",
+          "also": []
+        }
+      ]
+    }
+  ]
+}
