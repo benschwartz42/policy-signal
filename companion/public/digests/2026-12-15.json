@@ -1,0 +1,34 @@
+{
+  "generated_at": "2026-12-15T13:03:17.842240+00:00",
+  "topic_count": 1,
+  "item_count": 2,
+  "topics": [
+    {
+      "name": "Payer Litigation & Enforcement",
+      "items": [
+        {
+          "title": "Aetna and Cigna face class action alleging AI-driven price-fixing - Crypto Briefing",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBWc0RqZ3J0dzViQlpzeTEzX0JuSmdILUhnM19UcmRMaUg0NkNMZXBhMG95RHZTX0lwTy1QQy1zb0VjZEpFWEFDOFllY0F1ZlhILXF0a2NieUtSRmZhb042U0tqQ2IteFNmNnVoN1VDZlQ4MTVYdVlF?oc=5",
+          "source": "Crypto Briefing",
+          "published": "2026-12-15T03:43:31+00:00",
+          "published_display": "Dec 15, 2026",
+          "score": 0.92,
+          "reason": "Class action litigation against major payers (Aetna and Cigna) alleging anti-competitive conduct directly falls within the payer litigation and enforcement topic.",
+          "summary": "Aetna and Cigna face a class action lawsuit alleging AI-driven price-fixing practices. The litigation claims the insurers used artificial intelligence algorithms to coordinate pricing strategies, reducing competition and inflating costs for consumers and providers. This enforcement action against two major national payers has implications for revenue-cycle teams regarding payer reimbursement practices, claims processing algorithms, and potential regulatory scrutiny of automated pricing mechanisms across the industry.",
+          "also": []
+        },
+        {
+          "title": "UnitedHealth the latest insurer to sue over the 2027 Medicare Advantage star ratings - Fierce Healthcare",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQcmRoNkl3eFZoeFhPM0VnX3BDRU5UT29TSVdmMHN4TEh5TWxZNl9yeExKRjBKQzA3TjhtaXd0Qlp4ZzZpaktxa2ZNcHMxNUJHYk9zcFBVY3QtVUhNRnI5cXBXWTdJYWczazNSc1ZJLVAyNjYteW1nWE5ULTA4OUwzLVMyOExVb1I3OE92ZUJfaVhKUFdId1V1SmFJOFM1OFBSdURzMmhNV2Z0UTNUNzU1Z2RvREtNZw?oc=5",
+          "source": "Fierce Healthcare",
+          "published": "2026-11-20T08:00:00+00:00",
+          "published_display": "Nov 20, 2026",
+          "score": 0.92,
+          "reason": "This reports litigation by a major payer (UnitedHealth) against a regulatory action, which falls squarely within payer litigation and enforcement coverage.",
+          "summary": "UnitedHealth has filed a lawsuit challenging the 2027 Medicare Advantage star ratings, making it the latest major insurer to litigate over CMS's quality rating methodology. The star ratings system directly impacts Medicare Advantage plan performance metrics and reimbursement implications. This legal action reflects broader industry disputes over how CMS calculates and applies these ratings, which influence plan competitiveness and payment adjustments. For revenue-cycle teams, star rating litigation affects MA plan profitability, bonus/penalty structures, and strategic positioning in the Medicare Advantage market.",
+          "also": []
+        }
+      ]
+    }
+  ]
+}
