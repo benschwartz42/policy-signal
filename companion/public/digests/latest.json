@@ -1,32 +1,80 @@
 {
-  "generated_at": "2026-12-15T13:03:17.842240+00:00",
-  "topic_count": 1,
-  "item_count": 2,
+  "generated_at": "2026-12-16T13:03:58.495783+00:00",
+  "topic_count": 2,
+  "item_count": 3,
   "topics": [
+    {
+      "name": "No Surprises Act Litigation",
+      "items": [
+        {
+          "title": "No Surprises Here – Providers Win Again In No Surprises Act TMA III Litigation Vacating Independent Dispute Resolution Rule - Legal 500",
+          "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxOQmsxbnNNQkNKZWduN01ZSEVEcEs1TWVocGNENkRrOFlEZXQ0MVBRdlRvbmxoRnZzUUs5UDd2S0VTWU42OEtudTlqajlRYWN0OTdXLXpqUnBxWUhCU2dLS0hIUDdaUUlfclB5bmF4NHVaWmpFdjNkeDZYM2hTeWZnY0NTa0hpUEFSVEtyUmZ0azRrSDhLOExEV3ZoSTVJaFhuRV9xdHh3azBKQlcwZTB6Z0ZLM1dzTFQwV1U3YXQtWnNiQU0wbUlDVl81Y3I3SGt3X0JpcmM1dV81UkYzTHRtVGl6SmtFVUtXNElIbDY5R0taSHZCY1ZnSHVqRWpHMTcyYVAwVDRnRVQ0a09OLTFrV29kbjZxSzRYNFlvOHJOYTdESzJUZGlPOWFsZWFzN09XblU0TVpxMEVRd1NCbm5Sbg?oc=5",
+          "source": "Legal 500",
+          "published": "2026-12-14T20:28:04+00:00",
+          "published_display": "Dec 14, 2026",
+          "score": 0.95,
+          "reason": "This item directly addresses federal No Surprises Act litigation involving the Independent Dispute Resolution (IDR) process, specifically a court decision vacating the IDR rule—a core topic element.",
+          "summary": "A court has vacated the Independent Dispute Resolution (IDR) rule under the No Surprises Act in the TMA III litigation, with providers prevailing in the case. The IDR process is a critical mechanism for resolving payment disputes between insurers and out-of-network providers, so vacating the rule directly impacts how providers and payers resolve balance-billing disputes and could affect revenue-cycle operations including claim payment timelines and dispute resolution procedures. This represents a significant legal development that revenue-cycle teams must monitor for potential changes to how they manage and resolve payment disputes with insurers.",
+          "also": [
+            {
+              "title": "What the No Surprises Act’s Arbitration Surge Reveals About Out-of-Network Payments - MedCity News",
+              "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbExTMnJueFJqUTRodHo3RTdMVVIyYU5KY183VmZWcGhSaV9kSHlTQVJVRkx4SnVCVmlLM1M4Y2FVbkVwQVBCanVYY3dTNktxempzS1VSQUVDQTNXNnpPYXdaajJja2hFc3BxSW02ZzhqYmpZTlQ1bENqQUpPQnVqTHNJWExqakFmQVBDQXZxXy0wcV8tMlFzbTNHT01kejR1NExBMWI1OHFyVndCSWlOc280dXZrUQ?oc=5",
+              "source": "MedCity News"
+            }
+          ]
+        },
+        {
+          "title": "Federal Agencies Issue FAQs, Again Extending Enforcement Relief For Surprise Billing QPA Calculations - Legal 500",
+          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQc1hqTEs0dHQ3SFZUMHdHVU9XbkNFVjFuemRwbmQ2cWFaVjR2LU5zeWVKNDIyNDRlM2tNQV9EN3dHdnJITUpMdEhHUW5URGRQMmV0bXBNLVpxVW9sOTVucEdreC1nMUpsYmoyYXRNODhkcDd0WE4ydnVKMzBwQk1tY3h5bDNrVTlyMVNMRERZa0RxelRIUVdUVk1ONk1rSkY1Z0ZZZlVtRk9NNWtJQ3lzb2dIVE1zUzFnNExPUV9BNFFqUWpOR0VZRWE2aWN4Vkt0UVVfZDRGOU9jQnQ3RjBKbmQ4R29kWmExemUyRFBxZFlZaFRPNG1pblhIdTh1QjQ?oc=5",
+          "source": "Legal 500",
+          "published": "2026-12-14T23:12:50+00:00",
+          "published_display": "Dec 14, 2026",
+          "score": 0.92,
+          "reason": "This item directly addresses federal agency guidance on No Surprises Act implementation, specifically QPA calculation enforcement relief, which is core to IDR and balance-billing rule administration.",
+          "summary": "Federal agencies issued new FAQs extending enforcement relief related to Qualified Payment Amount (QPA) calculations under the No Surprises Act. The guidance provides continued flexibility for health plans and providers on QPA compliance requirements, deferring enforcement penalties during the transition period. This matters to revenue-cycle teams because QPA calculations directly impact surprise billing protections, out-of-network billing determinations, and IDR process eligibility—core functions in claims processing and patient billing operations.",
+          "also": []
+        }
+      ]
+    },
     {
       "name": "Payer Litigation & Enforcement",
       "items": [
         {
-          "title": "Aetna and Cigna face class action alleging AI-driven price-fixing - Crypto Briefing",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBWc0RqZ3J0dzViQlpzeTEzX0JuSmdILUhnM19UcmRMaUg0NkNMZXBhMG95RHZTX0lwTy1QQy1zb0VjZEpFWEFDOFllY0F1ZlhILXF0a2NieUtSRmZhb042U0tqQ2IteFNmNnVoN1VDZlQ4MTVYdVlF?oc=5",
-          "source": "Crypto Briefing",
-          "published": "2026-12-15T03:43:31+00:00",
-          "published_display": "Dec 15, 2026",
-          "score": 0.92,
-          "reason": "Class action litigation against major payers (Aetna and Cigna) alleging anti-competitive conduct directly falls within the payer litigation and enforcement topic.",
-          "summary": "Aetna and Cigna face a class action lawsuit alleging AI-driven price-fixing practices. The litigation claims the insurers used artificial intelligence algorithms to coordinate pricing strategies, reducing competition and inflating costs for consumers and providers. This enforcement action against two major national payers has implications for revenue-cycle teams regarding payer reimbursement practices, claims processing algorithms, and potential regulatory scrutiny of automated pricing mechanisms across the industry.",
-          "also": []
-        },
-        {
-          "title": "UnitedHealth the latest insurer to sue over the 2027 Medicare Advantage star ratings - Fierce Healthcare",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQcmRoNkl3eFZoeFhPM0VnX3BDRU5UT29TSVdmMHN4TEh5TWxZNl9yeExKRjBKQzA3TjhtaXd0Qlp4ZzZpaktxa2ZNcHMxNUJHYk9zcFBVY3QtVUhNRnI5cXBXWTdJYWczazNSc1ZJLVAyNjYteW1nWE5ULTA4OUwzLVMyOExVb1I3OE92ZUJfaVhKUFdId1V1SmFJOFM1OFBSdURzMmhNV2Z0UTNUNzU1Z2RvREtNZw?oc=5",
+          "title": "Court dismisses $2.1B Medicare Advantage fraud suit against UnitedHealth Group - Fierce Healthcare",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSkc4eDZyTnVaQVlHdWxqOXdkVURCZlpiZkE3ZVg3ZE1ZNjNnMUdhT3VQNHdnMTNTMHhoUVVVZS12OUVESUd3TEdsQjZXZlBNSkpsaElWWGdKMVBVdTRrb2VtbjZsQ1RTTVkxOVdhNy1QVE1NdFR3dnVaSUJSOElNVFVuZkRCQmdoVS1RUEg4ZHM0SGtJUGRGeWM1YVZyTnBmSGRkZWR0THh4dVprLUZubW56dXE0OUE?oc=5",
           "source": "Fierce Healthcare",
-          "published": "2026-11-20T08:00:00+00:00",
-          "published_display": "Nov 20, 2026",
-          "score": 0.92,
-          "reason": "This reports litigation by a major payer (UnitedHealth) against a regulatory action, which falls squarely within payer litigation and enforcement coverage.",
-          "summary": "UnitedHealth has filed a lawsuit challenging the 2027 Medicare Advantage star ratings, making it the latest major insurer to litigate over CMS's quality rating methodology. The star ratings system directly impacts Medicare Advantage plan performance metrics and reimbursement implications. This legal action reflects broader industry disputes over how CMS calculates and applies these ratings, which influence plan competitiveness and payment adjustments. For revenue-cycle teams, star rating litigation affects MA plan profitability, bonus/penalty structures, and strategic positioning in the Medicare Advantage market.",
-          "also": []
+          "published": "2026-12-15T18:00:00+00:00",
+          "published_display": "Dec 15, 2026",
+          "score": 0.95,
+          "reason": "This reports a court dismissal of a major fraud lawsuit against UnitedHealthcare, a primary payer defendant, involving Medicare Advantage—a key litigation and enforcement matter directly affecting payer accountability and revenue-cycle operations.",
+          "summary": "A federal court dismissed a $2.1 billion Medicare Advantage fraud suit against UnitedHealth Group. The dismissal represents a significant legal outcome for one of the nation's largest payers and directly impacts litigation risk and potential financial liability related to Medicare Advantage claims handling and billing practices. This ruling is relevant to revenue-cycle teams as it affects exposure to fraud-related enforcement actions and sets precedent for similar claims against major payers, potentially influencing how payers process and adjudicate provider claims going forward.",
+          "also": [
+            {
+              "title": "UnitedHealth wins dismissal of Medicare Advantage fraud lawsuit - STAT",
+              "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZkZFTEQ2OHVNa2FsS1luTzdDRHdTUHRzVjBIU0l0elJKbmM5YlFfRUtPS3BoRG5SZUpabHUxVkk4dVBxQmRWZE1JQzVYa0hxcWdPY2xFd2JqWGpUenItN3BjYlppMVdmbWxmdVlWTE5jci1DMkRxZTBfQjc3WVQwTTZJQ2pNX3FkYkZ3X3AzbU1ndm5UMHphdG1WNGtrYXhRb3FIb0o0ZHc?oc=5",
+              "source": "STAT"
+            },
+            {
+              "title": "DOJ’s upcoding lawsuit against UnitedHealthcare dismissed by federal judge - HealthExec",
+              "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOR1ZIVXZvRFphbDE4UllrMTREREx2bmJNZWppWTJ1UDdLa0JlLU1ySGJXX3FiYnVjNHBLNVg4MXg2NG5obDlXcWdERDdXWFI5TUIwc0tLeE10Y184SjdBblRVdEhyRmJZU1FXalFVU2NFVWlQSVNKeWVoY0RhMmdNS29VbHFzUU5nRF9GRi1DbWtoQ3pocVZJNTRqLVFsY2sxRjhSR242endFbXVnUWF3TWhLOVd0cFJMTjIzaDFwZjFLN0hCZ3Z6bTh6T3JBUEdYQTRpaVgxUQ?oc=5",
+              "source": "HealthExec"
+            },
+            {
+              "title": "UnitedHealth Group wins dismissal of a Medicare Advantage whistleblower lawsuit - Star Tribune",
+              "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcFdqSnl1OWdtNGhPdEJ0SG1rZG1kdlpoM1JoLXZ5QjMtZFBGZnJRM3JORmdNQ1QwZHdPbUF6ZXN2TXk3ZU5XTWlKZUtVOXg3M0cxckRmMmVOWE1xZnVmNFVuUUhNeklHWlhGM1lpcEpRQ3JmdkNoWWpKSXBvOFlfc3VFb1FteFJiNUhwbWR1TlI1MVpfOGNzaVhGaXFFZXd3MFFhNlV6WXFXNDljaWxVNGRmMWl2c1JE?oc=5",
+              "source": "Star Tribune"
+            },
+            {
+              "title": "Judge Dismisses Medicare Fraud Lawsuit Against UnitedHealth - The New York Times",
+              "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOcTlVU05pT1pWNV9KcGppYWJMX0xMamExZFRuUlB1SXNHUWpuaG5pRjlTZFBGZjZSbEttd0Zma1BxdXBzWThIU0hMSDNLRnhYSGJIdjJwWlJYWTdKZE91VXQzT00welA5WHRrT1NEWnJJQ2V5OTNfbGNzRDBfMzNzMk1vMTBwWWlxZG1qelFIbjF6dk1pMHc?oc=5",
+              "source": "The New York Times"
+            },
+            {
+              "title": "UnitedHealth Stock (UNH) Is Edging Higher in Premarket After Medicare Lawsuit Dismissal - TipRanks",
+              "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSkhVWTB4RmV4UXhTc09MTWhyMVl3NlRnN1NheUE1YWFvUk9oZ0Q4WGpCbkhwdTFlVTI1VDBGTUJ6blpDR2c4OVNaZnNMWkswc3NkV3RHd0JmZXRhOHVSX1FJbzRjZmpRdDZ2RFl5Y2JzamF2WEtvdXQySVdLcXBQT091b0NoUWxHYkdmVHV3Z3JBeks1Z19SSS1IajFEM19ySUdaTHRZaVVaZlU?oc=5",
+              "source": "TipRanks"
+            }
+          ]
         }
       ]
     }
