@@ -1,0 +1,39 @@
+{
+  "generated_at": "2026-12-17T13:03:43.844784+00:00",
+  "topic_count": 2,
+  "item_count": 2,
+  "topics": [
+    {
+      "name": "No Surprises Act Litigation",
+      "items": [
+        {
+          "title": "The No Surprises Act: A District Court's Decision Results In Federal IDR Outage - Legal 500",
+          "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNY1hRcUxWYnRRNlpmTmlIMGRkX0RrTmlRM0xnelUwbUNRN0wyb0VPODVoYXlIaDFxdUdLX05DdXhvamc0dFlyVGpGakpnSWdZd0FtNjdodF9fbGtzUjdlenFQd3Q3TmpiQWZIVF9uT2J6Wm5ZTnBIX1pOc295enhJLXJuOWplc1RqSlgtazdHU3pNNEZneDVUNlpPNTRRTU5saFhCdElaZ2YwVnBpZDVNb3h4TlJNOXhrT0tqNl8wX1VRempTWTBJU2F5RUxzUXlVZmJDYTctM0puWVowbTRWTnFLWGFqLVZKTnVKOWhZcWVaaS1pa3RHWDR3?oc=5",
+          "source": "Legal 500",
+          "published": "2026-12-17T01:25:16+00:00",
+          "published_display": "Dec 17, 2026",
+          "score": 0.92,
+          "reason": "This item directly addresses No Surprises Act litigation and its impact on the Independent Dispute Resolution (IDR) process, which is a core element of the topic definition.",
+          "summary": "A district court decision has resulted in a federal outage of the Independent Dispute Resolution (IDR) process, which is central to the No Surprises Act's implementation. This litigation-driven disruption directly affects the mechanism through which out-of-network billing disputes are resolved between insurers and providers. Revenue-cycle teams rely on the IDR process to manage balance-billing disputes and claim resolutions, making any outage or legal interruption operationally critical. The specific court decision and its legal reasoning are indicated to have triggered this federal-level IDR system disruption.",
+          "also": []
+        }
+      ]
+    },
+    {
+      "name": "Payer Litigation & Enforcement",
+      "items": [
+        {
+          "title": "<a href=\"https://www.fiercehealthcare.com/payers/court-dismisses-21b-medicare-advantage-fraud-suit-against-unitedhealth-group\" hreflang=\"en\">Court dismisses $2.1B Medicare Advantage fraud suit against UnitedHealth Group</a>",
+          "url": "https://www.fiercehealthcare.com/payers/court-dismisses-21b-medicare-advantage-fraud-suit-against-unitedhealth-group",
+          "source": "Fierce Healthcare",
+          "published": null,
+          "published_display": "undated",
+          "score": 0.95,
+          "reason": "This reports a court ruling dismissing a major Medicare Advantage fraud suit against UnitedHealthcare, a primary payer defendant, directly matching the litigation and CMS/Medicare Advantage enforcement category in the topic definition.",
+          "summary": "A court dismissed a $2.1 billion Medicare Advantage fraud lawsuit against UnitedHealth Group after a lengthy litigation. The suit alleged fraudulent billing or improper payment claims under the Medicare Advantage program, which falls under CMS enforcement authority. This ruling resolves a significant exposure for one of the nation's largest health insurers and affects revenue-cycle operations by clarifying Medicare Advantage compliance obligations and reducing regulatory risk related to MA billing practices.",
+          "also": []
+        }
+      ]
+    }
+  ]
+}
