@@ -1,0 +1,40 @@
+{
+  "generated_at": "2026-12-18T13:02:26.491219+00:00",
+  "topic_count": 1,
+  "item_count": 2,
+  "topics": [
+    {
+      "name": "Payer Litigation & Enforcement",
+      "items": [
+        {
+          "title": "Cigna sued over $19.3M in alleged underpayments and ER downcoding - BenefitsPRO",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQnNQd1UtZ3R0MFRwTHVLdmxtMDFoXzRiMmVpMmhBeFhNa0hVTTNqODlBMG5oRE5lV0pObDFyN01mcmRTeGttbmcxems0OGJnMzlkTTVIWUM3QmpRLTJXZkd5SXQ3MHAxY1Y5OGVwcE9lWVhIaWlMdFIzdG5IMjNWVU9oTm9iN3ZDSUhONnE2S1MwN1VWTUxwMXNNNU9SeEJo?oc=5",
+          "source": "BenefitsPRO",
+          "published": "2026-12-17T14:41:31+00:00",
+          "published_display": "Dec 17, 2026",
+          "score": 0.95,
+          "reason": "This is a direct payer litigation case involving Cigna, a major insurer, with allegations of underpayments and emergency room downcoding—both core enforcement topics within the rubric.",
+          "summary": "Cigna has been sued for alleged underpayments and emergency room downcoding totaling $19.3 million. The lawsuit targets a major insurer's claims-payment practices, specifically claiming systematic underpayment and improper downcoding of emergency department services. This case is directly relevant to healthcare revenue-cycle teams as it addresses payer reimbursement disputes and downcoding practices that affect provider compensation and claim adjudication processes.",
+          "also": []
+        },
+        {
+          "title": "Judge Dismisses $2.1 Billion Medicare Advantage Fraud Case Against UnitedHealth - Law Commentary",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNc3IwQXZxOXRwaVQ0dzQ3WUJ2bHZNemNKamdoTW1qRVRVX1Nlbm5ZX1Fidk9EV0JXMmtaLWI0eFJwQlhkZkdvVThPX01xOFJCeGhhblMwWWlPY25PV04yNjkxZ0Z6Ml94enoydzVCbjB0Q2trNkFlUk9kaWlPbmdpeDlOVlhVZ3RFS0o1cXhjOXg0RHdSdjFvREt0MHpYaVNrYktIdkJB?oc=5",
+          "source": "Law Commentary",
+          "published": "2026-12-16T15:50:00+00:00",
+          "published_display": "Dec 16, 2026",
+          "score": 0.95,
+          "reason": "This reports a judicial ruling dismissing a major fraud case against UnitedHealthcare involving Medicare Advantage, a core litigation and enforcement matter directly affecting payer accountability and revenue-cycle operations.",
+          "summary": "A federal judge dismissed a $2.1 billion Medicare Advantage fraud case against UnitedHealth Group, eliminating claims alleging improper billing or claims practices. The dismissal represents a significant legal victory for UnitedHealthcare and removes a material enforcement risk that had threatened substantial financial penalties. This outcome affects revenue-cycle teams by reducing immediate enforcement pressure on Medicare Advantage billing practices and clarifying legal exposure for payer-related compliance matters, though the specific grounds for dismissal and any remaining appeals will shape ongoing regulatory interpretations of Medicare Advantage billing standards.",
+          "also": [
+            {
+              "title": "UnitedHealth wins dismissal of $2.1B Medicare Advantage fraud case - Healthcare Finance News",
+              "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNY1I5dEhWcEZaRnNwWDZBcFMxYmlJQkZiUXVYdTBfd2NuenMtcUg2SEpQVUtNVXRGd1FEdVU2MC1GaTBrZV9taFdHSUNxa0w1QnBSSGtuRHUwTXBWYTh4M2tFRk11WHp3UEhDQUJJNExWd0kzMU55TXFZTWJVMUtKeE0zYlpQSGtrTXUxVkdCRGlSenh6eDRlLWRqWV94LW1Yanh3TkFJRQ?oc=5",
+              "source": "Healthcare Finance News"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
