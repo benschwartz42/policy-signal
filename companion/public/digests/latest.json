@@ -1,38 +1,81 @@
 {
-  "generated_at": "2026-12-18T13:02:26.491219+00:00",
-  "topic_count": 1,
-  "item_count": 2,
+  "generated_at": "2026-12-19T13:04:02.164251+00:00",
+  "topic_count": 3,
+  "item_count": 5,
   "topics": [
+    {
+      "name": "No Surprises Act Litigation",
+      "items": [
+        {
+          "title": "Court Strikes Down Portions Of Federal Regulations Concerning No Surprises Act - Legal 500",
+          "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOX1dqNmpZUGhUekpUd3B3YkdMeWVINnFhNlJGUlJHLVBWRWJSOXhmX2JWRjF2R3ZFSlFacklobnhoSzRVaVl4Tjd2YUtHTWVqa0JBS3Z4VmR6Ti1zcllNMmVsX3RScF9ZUnQweEZpYWNNRUk0WE9iNGRPcHZ0SUFjMXQ1VDRVWEoxODlWMVJMX1N2ZUduN2pCdklnMG51amdHMFY1UFU2WE1hVnI3QW8yaDV3aWNCbTVZa0p3TUJNRU43cEdXLTNQZDRvaGFiX3lUdFBzazRBNHcxbUppd2I0Q3YzQ3JpdUpuLXZwTDBOSG4xYVFOcEFueGh3?oc=5",
+          "source": "Legal 500",
+          "published": "2026-12-17T21:55:22+00:00",
+          "published_display": "Dec 17, 2026",
+          "score": 0.92,
+          "reason": "This item directly addresses federal litigation that strikes down portions of No Surprises Act regulations, which is core to the topic of NSA litigation and regulatory interpretation.",
+          "summary": "A federal court has struck down portions of the regulations implementing the No Surprises Act, though the specific regulatory provisions and effective dates are not detailed in this excerpt. This litigation outcome directly impacts how HHS/CMS rules governing balance-billing protections and the Independent Dispute Resolution process are enforced. Revenue-cycle teams must monitor this ruling to understand which NSA compliance requirements may be invalidated or require revision, as the struck-down regulations may have governed IDR procedures, network adequacy standards, or cost-sharing rules that affect billing operations.",
+          "also": [
+            {
+              "title": "No Surprises Act Update: Rule Governing Dispute Resolution Process Set Aside - Legal 500",
+              "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPaUZUV003SHhkRFlJU01XYUZmNmtiRlJ6d1hzeGloellQaWlSTl9wZ1JCQ2dLTjhjSWJTQWZWMzdKcDZTWWJZbEM0U3VOU2Fja2RmR2NGeU01WkphZ0o2RE85bUEzQm1mVndtSmp3Uk5MbFVaN2lISnNvTmlpelp3VFFQcS1zMGd1UVY0aVVGQTdITUMtall0bFRnSjBUdzl0dnlnSVVTcFVaS3VwcTJnQlA2Sy1mVmlDWXNBX0FQOUhlWlRiYko0eGRqcWZlWHlKclZsa01TcW11TDVwVkp4dGpjaXhWUjZ1NWlpM1ZUWmFoUQ?oc=5",
+              "source": "Legal 500"
+            }
+          ]
+        },
+        {
+          "title": "CMS Publishes Letters On No Surprises Act Enforcement In States - Legal 500",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNYUF5ZVRtY1hMTTV3aXhKa0UxY2Y5Sk1wWjRJaS1IM21BaVAyZXV3NzRGREV2T1F3dzVzTlZPeEFXM2NaLV9zWW42YmJWZzRnOHo1NlYyWkgwMGtIbmtGRGdOdkVhQzR4RG83YTZ3aW1zWWEtNjZoN0RGNzl4d1pFLTBxQkZ6THBLSHV2Z2ItSWNXVzZaOWI3UHhXc25WY3FOeUtPaGlKNWlUTzBlVEV4Q2xaZWVNc1VkQjlrQzZKLUtXU1V3LWd2ZDN3dGplRnRXbEF3SmE2ZmhDNm5xVlVCVGk3MVpsQQ?oc=5",
+          "source": "Legal 500",
+          "published": "2026-12-17T20:26:58+00:00",
+          "published_display": "Dec 17, 2026",
+          "score": 0.85,
+          "reason": "CMS enforcement letters on No Surprises Act implementation directly address regulatory action and guidance affecting balance-billing protections and enforcement, which are core elements of NSA rulemaking and compliance.",
+          "summary": "CMS has published letters addressing No Surprises Act enforcement activities across states. The letters provide guidance on CMS's enforcement approach and expectations for state compliance with federal NSA requirements, including balance-billing protections and related provisions. This guidance affects how healthcare providers, payers, and state regulators must implement and enforce NSA rules. Revenue-cycle teams need this enforcement guidance to ensure their balance-billing and claim-handling processes meet updated CMS expectations and avoid potential penalties.",
+          "also": []
+        },
+        {
+          "title": "Agency FAQs Reveal Employers Continue To Struggle With No Surprises Act & Transparency In Coverage Implementation - Legal 500",
+          "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQMDFkTU9seF9pRzgtNm5ZXzByT2Q3emJxejJUTGk3QzdpR08zUG5ic1lZZzZKMDdxRkVSbm56dFIzUlk3M3FOVkJLSURNbXBkTVpYb2xIcWZiMml0ajZ6VHZMWXZVYzRSQ1ZlNnNYejZSblh3SWZULUVpell0eTROTkV3WE02MmFHYnFCUnVSTEtsVHN0WG94YmlDd18wblprSHdxbmhOX1VVaW5FOEpvcWpXX3AxRkEtZG5iZ05Yd1Q3MVI3YjRPQ2t0RmVuNmI5TEhqZWpEQjZZc0NRdGh5SVhab1kzQldFUWEwODRINEpPd29WYXNPcDdoOE0zVUkxVGZNdG5zTGNFY3JTN3dPRA?oc=5",
+          "source": "Legal 500",
+          "published": "2026-12-18T05:41:01+00:00",
+          "published_display": "Dec 18, 2026",
+          "score": 0.72,
+          "reason": "The item addresses employer implementation challenges with the No Surprises Act and transparency requirements through agency guidance, which is directly relevant to revenue-cycle operations and compliance, though it appears to be a general explainer rather than a report of regulatory movement or litigation.",
+          "summary": "Agency FAQs indicate that employers continue facing difficulties implementing the No Surprises Act and Transparency in Coverage requirements. The guidance addresses ongoing compliance challenges related to balance-billing protections and cost transparency obligations under federal law. Revenue-cycle teams are affected as these implementation struggles directly impact claim processing, patient cost estimation, and denial management workflows across healthcare organizations.",
+          "also": []
+        }
+      ]
+    },
+    {
+      "name": "Federal IDR",
+      "items": [
+        {
+          "title": "No Surprises Act (NSA) Independent Dispute Resolution (IDR) Process: Data Analysis for 2025 - Every CRS Report",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE84X19UcVlValZqNGFuNDJRNGM0My1odDc5MUlZd1VheHpGczNQVTNNQVhfbWVtVEdLSFBlVm9OQXpHbUNEYUNRVTVzME1MRDk1U1k4WEE5aG5mM3NXYWs0?oc=5",
+          "source": "Every CRS Report",
+          "published": "2026-12-15T07:17:16+00:00",
+          "published_display": "Dec 15, 2026",
+          "score": 0.85,
+          "reason": "This CRS report provides data analysis on the federal IDR process under the No Surprises Act, directly addressing operational performance and outcomes that affect how out-of-network payment disputes are administered and resolved.",
+          "summary": "The Congressional Research Service released a 2025 data analysis report on the No Surprises Act's Independent Dispute Resolution process. The report examines operational metrics and trends from the federal IDR system, which handles arbitration of out-of-network payment disputes between insurers and providers. This analysis helps revenue-cycle teams understand IDR process performance, dispute resolution patterns, and systemic outcomes that influence claim resolution timelines and payment determinations. The data-driven assessment is relevant for organizations managing out-of-network claims and tracking IDR performance trends.",
+          "also": []
+        }
+      ]
+    },
     {
       "name": "Payer Litigation & Enforcement",
       "items": [
         {
-          "title": "Cigna sued over $19.3M in alleged underpayments and ER downcoding - BenefitsPRO",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQnNQd1UtZ3R0MFRwTHVLdmxtMDFoXzRiMmVpMmhBeFhNa0hVTTNqODlBMG5oRE5lV0pObDFyN01mcmRTeGttbmcxems0OGJnMzlkTTVIWUM3QmpRLTJXZkd5SXQ3MHAxY1Y5OGVwcE9lWVhIaWlMdFIzdG5IMjNWVU9oTm9iN3ZDSUhONnE2S1MwN1VWTUxwMXNNNU9SeEJo?oc=5",
-          "source": "BenefitsPRO",
-          "published": "2026-12-17T14:41:31+00:00",
-          "published_display": "Dec 17, 2026",
-          "score": 0.95,
-          "reason": "This is a direct payer litigation case involving Cigna, a major insurer, with allegations of underpayments and emergency room downcoding—both core enforcement topics within the rubric.",
-          "summary": "Cigna has been sued for alleged underpayments and emergency room downcoding totaling $19.3 million. The lawsuit targets a major insurer's claims-payment practices, specifically claiming systematic underpayment and improper downcoding of emergency department services. This case is directly relevant to healthcare revenue-cycle teams as it addresses payer reimbursement disputes and downcoding practices that affect provider compensation and claim adjudication processes.",
+          "title": "5 Things to Know About the Medicare Advantage Star Ratings Lawsuits - The American Journal of Managed Care",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQd3Rtb3Jtdm1JaW5QLTJ1aThJbEVTbks0aFhIRDd0SktWTWhVcXcwV1lOcjhZZFA1aHE0d2xhWkxVQ3lfSjVaWkVvTVdHbGhWTXFQVkFGbkdBOFZBVVJLZWVuNUg5UTNwTGlXUjBGOEREejd6bHpLaWxxTHJoS0tuLTE2M2lZbl9iamliamJjVTg3OGs0NUYtcg?oc=5",
+          "source": "The American Journal of Managed Care",
+          "published": "2026-12-18T17:43:12+00:00",
+          "published_display": "Dec 18, 2026",
+          "score": 0.85,
+          "reason": "This article directly addresses Medicare Advantage Star Ratings litigation involving payers, which falls squarely within CMS/Medicare Advantage sanctions and regulatory enforcement actions against insurers.",
+          "summary": "The American Journal of Managed Care published an article summarizing key issues in Medicare Advantage Star Ratings lawsuits. These lawsuits involve regulatory and legal challenges to how Medicare Advantage plans are rated and potentially sanctioned by CMS, affecting payer compliance obligations and revenue-cycle operations. The article provides five key takeaways about the litigation landscape surrounding MA Star Ratings, which are directly tied to CMS enforcement mechanisms and potential penalties for health plans. Revenue-cycle teams must understand these cases because Star Ratings affect plan performance metrics, reimbursement adjustments, and regulatory risk exposure for MA insurers.",
           "also": []
-        },
-        {
-          "title": "Judge Dismisses $2.1 Billion Medicare Advantage Fraud Case Against UnitedHealth - Law Commentary",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNc3IwQXZxOXRwaVQ0dzQ3WUJ2bHZNemNKamdoTW1qRVRVX1Nlbm5ZX1Fidk9EV0JXMmtaLWI0eFJwQlhkZkdvVThPX01xOFJCeGhhblMwWWlPY25PV04yNjkxZ0Z6Ml94enoydzVCbjB0Q2trNkFlUk9kaWlPbmdpeDlOVlhVZ3RFS0o1cXhjOXg0RHdSdjFvREt0MHpYaVNrYktIdkJB?oc=5",
-          "source": "Law Commentary",
-          "published": "2026-12-16T15:50:00+00:00",
-          "published_display": "Dec 16, 2026",
-          "score": 0.95,
-          "reason": "This reports a judicial ruling dismissing a major fraud case against UnitedHealthcare involving Medicare Advantage, a core litigation and enforcement matter directly affecting payer accountability and revenue-cycle operations.",
-          "summary": "A federal judge dismissed a $2.1 billion Medicare Advantage fraud case against UnitedHealth Group, eliminating claims alleging improper billing or claims practices. The dismissal represents a significant legal victory for UnitedHealthcare and removes a material enforcement risk that had threatened substantial financial penalties. This outcome affects revenue-cycle teams by reducing immediate enforcement pressure on Medicare Advantage billing practices and clarifying legal exposure for payer-related compliance matters, though the specific grounds for dismissal and any remaining appeals will shape ongoing regulatory interpretations of Medicare Advantage billing standards.",
-          "also": [
-            {
-              "title": "UnitedHealth wins dismissal of $2.1B Medicare Advantage fraud case - Healthcare Finance News",
-              "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNY1I5dEhWcEZaRnNwWDZBcFMxYmlJQkZiUXVYdTBfd2NuenMtcUg2SEpQVUtNVXRGd1FEdVU2MC1GaTBrZV9taFdHSUNxa0w1QnBSSGtuRHUwTXBWYTh4M2tFRk11WHp3UEhDQUJJNExWd0kzMU55TXFZTWJVMUtKeE0zYlpQSGtrTXUxVkdCRGlSenh6eDRlLWRqWV94LW1Yanh3TkFJRQ?oc=5",
-              "source": "Healthcare Finance News"
-            }
-          ]
         }
       ]
     }
