@@ -1,0 +1,50 @@
+{
+  "generated_at": "2026-12-20T13:03:32.351360+00:00",
+  "topic_count": 2,
+  "item_count": 3,
+  "topics": [
+    {
+      "name": "No Surprises Act Litigation",
+      "items": [
+        {
+          "title": "Arbitrator Awards $928,314 for Three Blood Tests, Raising Questions About Surprise Billing Costs - Medical Daily",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWkdYcEZoUmtmRnN3ZU43dU9mcjR6c1BScHJFU0RxaTFId0tna3pvbUdXVi1VSmZBbHktQmM1TkFTNGd2bGd1NmwxUUtDb21RZ2J0RnN4QXpTQmJqRUJFU2w2MEczSWE1VjdER0xUelRQMlpZMlRyMTIxaVd1b0hqeUpBYTNOcGdaWF9PcEtVU3FEMWs?oc=5",
+          "source": "Medical Daily",
+          "published": "2026-12-19T13:45:21+00:00",
+          "published_display": "Dec 19, 2026",
+          "score": 0.78,
+          "reason": "This item directly illustrates a surprise billing dispute outcome under the No Surprises Act's Independent Dispute Resolution process, which is core to NSA implementation and enforcement.",
+          "summary": "An arbitrator awarded $928,314 in an Independent Dispute Resolution case involving three blood tests, a decision that highlights extreme cost disparities in surprise billing disputes under the No Surprises Act. The case exemplifies how IDR arbitrators are resolving balance-billing conflicts when providers and insurers dispute appropriate payment amounts for out-of-network services. This outcome raises concerns about the effectiveness of the NSA's IDR process in controlling unexpectedly high arbitration awards and may indicate inconsistent application of benchmark pricing methodologies used to settle such disputes. Revenue-cycle teams should monitor such arbitration outcomes as they set precedents for similar disputes and reveal potential vulnerabilities in the NSA's dispute resolution framework.",
+          "also": []
+        },
+        {
+          "title": "New Surprise Billing Legislation And Rules Go Into Effect On January 1 - Legal 500",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOS3kzMWdxY3EzZ1lGaExoejFjbzg0ZHRjVEZwT2VfcjRGbExpTlc5YkI0YVpZWnQ4TTVBcHZBU2JMaHlBZ3E5UDNRZW5WYURJRmNqcXZMZC1xejVjUXlhV3RCc0J0dTlkQXh5RUtGbEo1dkM2YU5uOGt6UWlkZ3JMU2IxeDlJMW1VRS13YkwtbUhyM2hIeVVldElSSktUTWpITzJQRjI0SVRmaldRVk5zTFFMR3lHWTljOXYyR0FHQmw4X3dvT0hSX3RhTG1rQUloN2h1dzE2MA?oc=5",
+          "source": "Legal 500",
+          "published": "2026-12-17T22:55:45+00:00",
+          "published_display": "Dec 17, 2026",
+          "score": 0.75,
+          "reason": "The item directly addresses No Surprises Act rules taking effect on January 1, which is core to the topic's rulemaking and implementation focus, though the excerpt alone does not provide sufficient detail to assess whether it moves/interprets rules or merely explains them.",
+          "summary": "New surprise billing legislation and rules under the No Surprises Act became effective on January 1. The Legal 500 article covers these new regulatory requirements, though the excerpt provided does not specify which particular rules, agencies, or provisions are detailed or whether the coverage addresses substantive changes to balance-billing protections, IDR processes, or enforcement mechanisms. Revenue-cycle teams need to understand implementation requirements affecting claim processing, patient billing, and dispute resolution procedures under the federal law.",
+          "also": []
+        }
+      ]
+    },
+    {
+      "name": "Payer Litigation & Enforcement",
+      "items": [
+        {
+          "title": "Oklahoma seniors face growing problems with Medicare Advantage plans - The Lawton Constitution",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxObVdJMDdCNnMwSlpla19aVEk2NWZ5UFVSTm56WlNfZ1ZodTkyMXBLWG5SR0oyTk1xUi1nTnRFYXVYV0U2UmpyNnZrcWJGZUpNOTNGY2tDY0FLNFpfeG1CUHFFbUU3TlRVUDhJdXZDMEMyNlZFR1l3aTFHRC1ETXZfcWRQOXM0dDRjd3BzalpYQTQ2ZmJPZmRvOGI3VGdrYXpLcDJzRmRpX3U5eDJjQzE4WXdRQVhhblRoMmtHcy1mNGRObkN6TW5XVlQ4M09Tb05SR3lVRkhSb0pzS0hISEZpMkpWWU0?oc=5",
+          "source": "The Lawton Constitution",
+          "published": "2026-12-20T08:28:00+00:00",
+          "published_display": "Dec 20, 2026",
+          "score": 0.72,
+          "reason": "The article addresses problems with Medicare Advantage plans affecting seniors, which may involve claims-denial, coverage issues, or regulatory concerns relevant to payer enforcement, though the excerpt alone does not confirm specific litigation, enforcement action, or regulatory sanction.",
+          "summary": "Oklahoma seniors are experiencing growing problems with Medicare Advantage plans, according to reporting by The Lawton Constitution. While the excerpt provided does not detail specific litigation, enforcement actions, or regulatory sanctions, the article appears to address systemic issues with MA plan operations that could involve claims handling, coverage denials, or other practices subject to CMS oversight and potential enforcement. Revenue-cycle teams should monitor this story for details on whether state attorneys general, CMS, or private parties are pursuing enforcement actions against specific MA insurers, as such actions could impact payment policies and claims processing procedures. The relevance depends on whether the full article documents actual litigation, regulatory action, or enforceable policy changes rather than general consumer complaints alone.",
+          "also": []
+        }
+      ]
+    }
+  ]
+}

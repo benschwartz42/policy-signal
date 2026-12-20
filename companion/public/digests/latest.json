@@ -1,64 +1,31 @@
 {
-  "generated_at": "2026-12-19T13:04:02.164251+00:00",
-  "topic_count": 3,
-  "item_count": 5,
+  "generated_at": "2026-12-20T13:03:32.351360+00:00",
+  "topic_count": 2,
+  "item_count": 3,
   "topics": [
     {
       "name": "No Surprises Act Litigation",
       "items": [
         {
-          "title": "Court Strikes Down Portions Of Federal Regulations Concerning No Surprises Act - Legal 500",
-          "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOX1dqNmpZUGhUekpUd3B3YkdMeWVINnFhNlJGUlJHLVBWRWJSOXhmX2JWRjF2R3ZFSlFacklobnhoSzRVaVl4Tjd2YUtHTWVqa0JBS3Z4VmR6Ti1zcllNMmVsX3RScF9ZUnQweEZpYWNNRUk0WE9iNGRPcHZ0SUFjMXQ1VDRVWEoxODlWMVJMX1N2ZUduN2pCdklnMG51amdHMFY1UFU2WE1hVnI3QW8yaDV3aWNCbTVZa0p3TUJNRU43cEdXLTNQZDRvaGFiX3lUdFBzazRBNHcxbUppd2I0Q3YzQ3JpdUpuLXZwTDBOSG4xYVFOcEFueGh3?oc=5",
-          "source": "Legal 500",
-          "published": "2026-12-17T21:55:22+00:00",
-          "published_display": "Dec 17, 2026",
-          "score": 0.92,
-          "reason": "This item directly addresses federal litigation that strikes down portions of No Surprises Act regulations, which is core to the topic of NSA litigation and regulatory interpretation.",
-          "summary": "A federal court has struck down portions of the regulations implementing the No Surprises Act, though the specific regulatory provisions and effective dates are not detailed in this excerpt. This litigation outcome directly impacts how HHS/CMS rules governing balance-billing protections and the Independent Dispute Resolution process are enforced. Revenue-cycle teams must monitor this ruling to understand which NSA compliance requirements may be invalidated or require revision, as the struck-down regulations may have governed IDR procedures, network adequacy standards, or cost-sharing rules that affect billing operations.",
-          "also": [
-            {
-              "title": "No Surprises Act Update: Rule Governing Dispute Resolution Process Set Aside - Legal 500",
-              "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPaUZUV003SHhkRFlJU01XYUZmNmtiRlJ6d1hzeGloellQaWlSTl9wZ1JCQ2dLTjhjSWJTQWZWMzdKcDZTWWJZbEM0U3VOU2Fja2RmR2NGeU01WkphZ0o2RE85bUEzQm1mVndtSmp3Uk5MbFVaN2lISnNvTmlpelp3VFFQcS1zMGd1UVY0aVVGQTdITUMtall0bFRnSjBUdzl0dnlnSVVTcFVaS3VwcTJnQlA2Sy1mVmlDWXNBX0FQOUhlWlRiYko0eGRqcWZlWHlKclZsa01TcW11TDVwVkp4dGpjaXhWUjZ1NWlpM1ZUWmFoUQ?oc=5",
-              "source": "Legal 500"
-            }
-          ]
-        },
-        {
-          "title": "CMS Publishes Letters On No Surprises Act Enforcement In States - Legal 500",
-          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNYUF5ZVRtY1hMTTV3aXhKa0UxY2Y5Sk1wWjRJaS1IM21BaVAyZXV3NzRGREV2T1F3dzVzTlZPeEFXM2NaLV9zWW42YmJWZzRnOHo1NlYyWkgwMGtIbmtGRGdOdkVhQzR4RG83YTZ3aW1zWWEtNjZoN0RGNzl4d1pFLTBxQkZ6THBLSHV2Z2ItSWNXVzZaOWI3UHhXc25WY3FOeUtPaGlKNWlUTzBlVEV4Q2xaZWVNc1VkQjlrQzZKLUtXU1V3LWd2ZDN3dGplRnRXbEF3SmE2ZmhDNm5xVlVCVGk3MVpsQQ?oc=5",
-          "source": "Legal 500",
-          "published": "2026-12-17T20:26:58+00:00",
-          "published_display": "Dec 17, 2026",
-          "score": 0.85,
-          "reason": "CMS enforcement letters on No Surprises Act implementation directly address regulatory action and guidance affecting balance-billing protections and enforcement, which are core elements of NSA rulemaking and compliance.",
-          "summary": "CMS has published letters addressing No Surprises Act enforcement activities across states. The letters provide guidance on CMS's enforcement approach and expectations for state compliance with federal NSA requirements, including balance-billing protections and related provisions. This guidance affects how healthcare providers, payers, and state regulators must implement and enforce NSA rules. Revenue-cycle teams need this enforcement guidance to ensure their balance-billing and claim-handling processes meet updated CMS expectations and avoid potential penalties.",
+          "title": "Arbitrator Awards $928,314 for Three Blood Tests, Raising Questions About Surprise Billing Costs - Medical Daily",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWkdYcEZoUmtmRnN3ZU43dU9mcjR6c1BScHJFU0RxaTFId0tna3pvbUdXVi1VSmZBbHktQmM1TkFTNGd2bGd1NmwxUUtDb21RZ2J0RnN4QXpTQmJqRUJFU2w2MEczSWE1VjdER0xUelRQMlpZMlRyMTIxaVd1b0hqeUpBYTNOcGdaWF9PcEtVU3FEMWs?oc=5",
+          "source": "Medical Daily",
+          "published": "2026-12-19T13:45:21+00:00",
+          "published_display": "Dec 19, 2026",
+          "score": 0.78,
+          "reason": "This item directly illustrates a surprise billing dispute outcome under the No Surprises Act's Independent Dispute Resolution process, which is core to NSA implementation and enforcement.",
+          "summary": "An arbitrator awarded $928,314 in an Independent Dispute Resolution case involving three blood tests, a decision that highlights extreme cost disparities in surprise billing disputes under the No Surprises Act. The case exemplifies how IDR arbitrators are resolving balance-billing conflicts when providers and insurers dispute appropriate payment amounts for out-of-network services. This outcome raises concerns about the effectiveness of the NSA's IDR process in controlling unexpectedly high arbitration awards and may indicate inconsistent application of benchmark pricing methodologies used to settle such disputes. Revenue-cycle teams should monitor such arbitration outcomes as they set precedents for similar disputes and reveal potential vulnerabilities in the NSA's dispute resolution framework.",
           "also": []
         },
         {
-          "title": "Agency FAQs Reveal Employers Continue To Struggle With No Surprises Act & Transparency In Coverage Implementation - Legal 500",
-          "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQMDFkTU9seF9pRzgtNm5ZXzByT2Q3emJxejJUTGk3QzdpR08zUG5ic1lZZzZKMDdxRkVSbm56dFIzUlk3M3FOVkJLSURNbXBkTVpYb2xIcWZiMml0ajZ6VHZMWXZVYzRSQ1ZlNnNYejZSblh3SWZULUVpell0eTROTkV3WE02MmFHYnFCUnVSTEtsVHN0WG94YmlDd18wblprSHdxbmhOX1VVaW5FOEpvcWpXX3AxRkEtZG5iZ05Yd1Q3MVI3YjRPQ2t0RmVuNmI5TEhqZWpEQjZZc0NRdGh5SVhab1kzQldFUWEwODRINEpPd29WYXNPcDdoOE0zVUkxVGZNdG5zTGNFY3JTN3dPRA?oc=5",
+          "title": "New Surprise Billing Legislation And Rules Go Into Effect On January 1 - Legal 500",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOS3kzMWdxY3EzZ1lGaExoejFjbzg0ZHRjVEZwT2VfcjRGbExpTlc5YkI0YVpZWnQ4TTVBcHZBU2JMaHlBZ3E5UDNRZW5WYURJRmNqcXZMZC1xejVjUXlhV3RCc0J0dTlkQXh5RUtGbEo1dkM2YU5uOGt6UWlkZ3JMU2IxeDlJMW1VRS13YkwtbUhyM2hIeVVldElSSktUTWpITzJQRjI0SVRmaldRVk5zTFFMR3lHWTljOXYyR0FHQmw4X3dvT0hSX3RhTG1rQUloN2h1dzE2MA?oc=5",
           "source": "Legal 500",
-          "published": "2026-12-18T05:41:01+00:00",
-          "published_display": "Dec 18, 2026",
-          "score": 0.72,
-          "reason": "The item addresses employer implementation challenges with the No Surprises Act and transparency requirements through agency guidance, which is directly relevant to revenue-cycle operations and compliance, though it appears to be a general explainer rather than a report of regulatory movement or litigation.",
-          "summary": "Agency FAQs indicate that employers continue facing difficulties implementing the No Surprises Act and Transparency in Coverage requirements. The guidance addresses ongoing compliance challenges related to balance-billing protections and cost transparency obligations under federal law. Revenue-cycle teams are affected as these implementation struggles directly impact claim processing, patient cost estimation, and denial management workflows across healthcare organizations.",
-          "also": []
-        }
-      ]
-    },
-    {
-      "name": "Federal IDR",
-      "items": [
-        {
-          "title": "No Surprises Act (NSA) Independent Dispute Resolution (IDR) Process: Data Analysis for 2025 - Every CRS Report",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE84X19UcVlValZqNGFuNDJRNGM0My1odDc5MUlZd1VheHpGczNQVTNNQVhfbWVtVEdLSFBlVm9OQXpHbUNEYUNRVTVzME1MRDk1U1k4WEE5aG5mM3NXYWs0?oc=5",
-          "source": "Every CRS Report",
-          "published": "2026-12-15T07:17:16+00:00",
-          "published_display": "Dec 15, 2026",
-          "score": 0.85,
-          "reason": "This CRS report provides data analysis on the federal IDR process under the No Surprises Act, directly addressing operational performance and outcomes that affect how out-of-network payment disputes are administered and resolved.",
-          "summary": "The Congressional Research Service released a 2025 data analysis report on the No Surprises Act's Independent Dispute Resolution process. The report examines operational metrics and trends from the federal IDR system, which handles arbitration of out-of-network payment disputes between insurers and providers. This analysis helps revenue-cycle teams understand IDR process performance, dispute resolution patterns, and systemic outcomes that influence claim resolution timelines and payment determinations. The data-driven assessment is relevant for organizations managing out-of-network claims and tracking IDR performance trends.",
+          "published": "2026-12-17T22:55:45+00:00",
+          "published_display": "Dec 17, 2026",
+          "score": 0.75,
+          "reason": "The item directly addresses No Surprises Act rules taking effect on January 1, which is core to the topic's rulemaking and implementation focus, though the excerpt alone does not provide sufficient detail to assess whether it moves/interprets rules or merely explains them.",
+          "summary": "New surprise billing legislation and rules under the No Surprises Act became effective on January 1. The Legal 500 article covers these new regulatory requirements, though the excerpt provided does not specify which particular rules, agencies, or provisions are detailed or whether the coverage addresses substantive changes to balance-billing protections, IDR processes, or enforcement mechanisms. Revenue-cycle teams need to understand implementation requirements affecting claim processing, patient billing, and dispute resolution procedures under the federal law.",
           "also": []
         }
       ]
@@ -67,14 +34,14 @@
       "name": "Payer Litigation & Enforcement",
       "items": [
         {
-          "title": "5 Things to Know About the Medicare Advantage Star Ratings Lawsuits - The American Journal of Managed Care",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQd3Rtb3Jtdm1JaW5QLTJ1aThJbEVTbks0aFhIRDd0SktWTWhVcXcwV1lOcjhZZFA1aHE0d2xhWkxVQ3lfSjVaWkVvTVdHbGhWTXFQVkFGbkdBOFZBVVJLZWVuNUg5UTNwTGlXUjBGOEREejd6bHpLaWxxTHJoS0tuLTE2M2lZbl9iamliamJjVTg3OGs0NUYtcg?oc=5",
-          "source": "The American Journal of Managed Care",
-          "published": "2026-12-18T17:43:12+00:00",
-          "published_display": "Dec 18, 2026",
-          "score": 0.85,
-          "reason": "This article directly addresses Medicare Advantage Star Ratings litigation involving payers, which falls squarely within CMS/Medicare Advantage sanctions and regulatory enforcement actions against insurers.",
-          "summary": "The American Journal of Managed Care published an article summarizing key issues in Medicare Advantage Star Ratings lawsuits. These lawsuits involve regulatory and legal challenges to how Medicare Advantage plans are rated and potentially sanctioned by CMS, affecting payer compliance obligations and revenue-cycle operations. The article provides five key takeaways about the litigation landscape surrounding MA Star Ratings, which are directly tied to CMS enforcement mechanisms and potential penalties for health plans. Revenue-cycle teams must understand these cases because Star Ratings affect plan performance metrics, reimbursement adjustments, and regulatory risk exposure for MA insurers.",
+          "title": "Oklahoma seniors face growing problems with Medicare Advantage plans - The Lawton Constitution",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxObVdJMDdCNnMwSlpla19aVEk2NWZ5UFVSTm56WlNfZ1ZodTkyMXBLWG5SR0oyTk1xUi1nTnRFYXVYV0U2UmpyNnZrcWJGZUpNOTNGY2tDY0FLNFpfeG1CUHFFbUU3TlRVUDhJdXZDMEMyNlZFR1l3aTFHRC1ETXZfcWRQOXM0dDRjd3BzalpYQTQ2ZmJPZmRvOGI3VGdrYXpLcDJzRmRpX3U5eDJjQzE4WXdRQVhhblRoMmtHcy1mNGRObkN6TW5XVlQ4M09Tb05SR3lVRkhSb0pzS0hISEZpMkpWWU0?oc=5",
+          "source": "The Lawton Constitution",
+          "published": "2026-12-20T08:28:00+00:00",
+          "published_display": "Dec 20, 2026",
+          "score": 0.72,
+          "reason": "The article addresses problems with Medicare Advantage plans affecting seniors, which may involve claims-denial, coverage issues, or regulatory concerns relevant to payer enforcement, though the excerpt alone does not confirm specific litigation, enforcement action, or regulatory sanction.",
+          "summary": "Oklahoma seniors are experiencing growing problems with Medicare Advantage plans, according to reporting by The Lawton Constitution. While the excerpt provided does not detail specific litigation, enforcement actions, or regulatory sanctions, the article appears to address systemic issues with MA plan operations that could involve claims handling, coverage denials, or other practices subject to CMS oversight and potential enforcement. Revenue-cycle teams should monitor this story for details on whether state attorneys general, CMS, or private parties are pursuing enforcement actions against specific MA insurers, as such actions could impact payment policies and claims processing procedures. The relevance depends on whether the full article documents actual litigation, regulatory action, or enforceable policy changes rather than general consumer complaints alone.",
           "also": []
         }
       ]
