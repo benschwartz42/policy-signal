@@ -1,48 +1,47 @@
 {
-  "generated_at": "2026-12-21T13:04:13.744727+00:00",
-  "topic_count": 1,
+  "generated_at": "2026-12-22T13:03:21.585973+00:00",
+  "topic_count": 2,
   "item_count": 3,
   "topics": [
+    {
+      "name": "No Surprises Act Litigation",
+      "items": [
+        {
+          "title": "CMS opens petition period for organization seeking recertification as independent dispute resolution entity - American Hospital Association",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxORmhzNWtrbXhHRjVDUWNnbGUzMkMwRV9JWExzc2wzM0JTNjhQRFdkYkZKS2pIa0pOR0oyMnNYT3FXNmd1NXIxTW12akZfNWdSZElCeTZSOUNwQW9nMnFGbnBObm9KLWNjZHpMTWswSXBhSEtpbmVMVDVuMzI1Z25DUDVXV2lPdzEtNzZsQUoyX1lsdElKVEZCUTRILVpCbWRoeS1RRHpkSHV3Zzh5N0R6ak4ta0tYeVNhOFFNbUxER1A3el9zRnRUclZmMU1JZW9TSm1GWTVNZUg4TEZIWHc?oc=5",
+          "source": "American Hospital Association",
+          "published": "2026-12-22T03:27:42+00:00",
+          "published_display": "Dec 22, 2026",
+          "score": 0.85,
+          "reason": "The item directly addresses CMS administrative action regarding Independent Dispute Resolution (IDR) entity certification under the No Surprises Act, which is a core component of NSA implementation and directly affects revenue-cycle operations.",
+          "summary": "CMS has opened a petition period for organizations seeking recertification as Independent Dispute Resolution (IDR) entities under the No Surprises Act. IDR entities are third-party arbitrators who resolve payment disputes between insurers and healthcare providers when no agreement is reached on out-of-network claim amounts. This recertification process directly impacts the No Surprises Act's balance-billing protections and the dispute resolution mechanism that healthcare revenue-cycle teams rely on for claim payment determinations. The specific petition period details and deadline are not provided in the excerpt, but this represents an operational development in NSA implementation affecting provider access to IDR services.",
+          "also": []
+        }
+      ]
+    },
     {
       "name": "Payer Litigation & Enforcement",
       "items": [
         {
-          "title": "UnitedHealth wins dismissal of $2.1 billion Medicare Advantage case - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONHVMd19qLXh4V0JFelh3R0FtMVI2Vm05eVZlNHpKMEdVTGZVTUFGUWlyWlZmTVE1VE1ETVhMdTNtT3FIalVKMnd3LW4tbGFac0FTUDRIenlFSzQtWFRRbjlwVFNDTDJLN1p1bDFYWWtaR0piZEhjalF2Nm1QdmN5eUYzY1lRVXlCY3Fud2NzT1IxTHNveTRj?oc=5",
-          "source": "Yahoo Finance",
-          "published": "2026-12-17T17:20:00+00:00",
-          "published_display": "Dec 17, 2026",
-          "score": 0.95,
-          "reason": "This reports a court dismissal in a major Medicare Advantage litigation case against UnitedHealthcare, a leading payer, directly matching the topic's focus on payer litigation and CMS/Medicare Advantage enforcement actions.",
-          "summary": "UnitedHealthcare obtained a dismissal of a $2.1 billion Medicare Advantage case. The specific details of the claims, court jurisdiction, ruling date, and grounds for dismissal are not provided in this excerpt, limiting full context. The ruling is significant for revenue-cycle teams because Medicare Advantage disputes and payer litigation over payment practices and regulatory compliance directly affect claims processing, reimbursement rates, and financial exposure management. This dismissal may influence how UnitedHealthcare and competitors structure MA programs and payment policies going forward.",
-          "also": [
-            {
-              "title": "Latham Secures Complete Victory for UnitedHealth Group in Landmark Medicare Advantage False Claims Act Case - Latham & Watkins LLP",
-              "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOYnBJY1BBV25BUTc4TlRzQUlXU2pxNktwVVhldkwzVWRLclZXTG00RGFvQTNVRTF6T3ItM1Nld0xfT2pCYzQzYkhhcXM0eVNGQkVUMi04SlZlOEVtdl9vVlZxa2RxWEdURndVb1hjcWhqNGg1WFZqQ2diZUxUWFJuMDdGeXJRcnNOQXlzUU5pWHhFc1V5RF8zM3ljeUx5V3BfaE9MdU5uOWhvV0RBeGNBYVd5amlEZzZuOENEcENsTmZacUQ3ZXhZMkZkZVd3UQ?oc=5",
-              "source": "Latham & Watkins LLP"
-            }
-          ]
-        },
-        {
-          "title": "Insurance Refused To Pay for a Toddler’s $335,000 Heart Surgery",
-          "url": "https://kffhealthnews.org/health-care-costs/insurance-child-surgery-nh-vermont-massachusetts-bill-of-the-month-december-2026/",
-          "source": "KFF Health News",
-          "published": "2026-12-21T10:00:00+00:00",
+          "title": "Weekly Recap: UnitedHealth lawsuit dismissed and 2027 revenue forecast trails consensus - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOemplTmtSbE1xZXRJQVVlX29Zc09ydUdidkVSM1BfdWRtYm96Nk5fNGxOcjZGZXVJb0NMZk81RU1xV21mOW9LNVdrV093V1NtRGR5bnZ4ajYwdl8wYkZ4dGpENlVaUUl1RDdhQkIxODNoTkpWekhIMkZ6Yl9NT2lFSWRpWUZ3Q05GYzQ3SUJaVG5ISGNRZjJlR2ZsZWN6Z09Ed0tCdFNoblRCOUlnMUltc1MxWURIS0loUGIxMjIzQVdhVG44RzFkaW1aS0JiakJWV0pLYV9wMHlaejhYVmMwM3p3?oc=5",
+          "source": "TradingView",
+          "published": "2026-12-21T11:00:00+00:00",
           "published_display": "Dec 21, 2026",
-          "score": 0.92,
-          "reason": "This article documents a claims-denial case involving Elevance Health (Anthem), a major payer, where coverage was initially refused for a medically necessary procedure—a core example of payer enforcement issues and claims-handling disputes that directly impact revenue-cycle operations.",
-          "summary": "Anthem Blue Cross and Blue Shield of New Hampshire (Elevance Health) initially denied coverage for a toddler's $335,000 heart surgery before reversing course following inquiry by KFF Health News. The specific reason for the initial denial and the timeline for the coverage reversal are discussed in the article, illustrating a claims-handling dispute that affected provider payment. This case exemplifies the claims-denial issues that revenue-cycle teams must navigate when managing payer relationships and appeals, particularly with major carriers like Elevance, and highlights the need for robust documentation and advocacy to secure timely payment for medically necessary services.",
+          "score": 0.85,
+          "reason": "The item reports dismissal of a UnitedHealth lawsuit, which constitutes a litigation outcome involving a major payer and falls directly within the payer litigation enforcement topic.",
+          "summary": "A lawsuit against UnitedHealth was dismissed, though the article excerpt does not specify the nature of the suit, filing court, or dismissal details. The item also notes that UnitedHealth's 2027 revenue forecast trailed analyst consensus expectations, which is secondary market-performance data. Revenue-cycle teams should track the litigation dismissal outcome, though the excerpt lacks specifics on the claims involved or whether this affects ongoing enforcement or similar disputes; teams would need to access the full article for details on the suit's subject matter and implications.",
           "also": []
         },
         {
-          "title": "Cigna lawsuit seeks class certifications over PxDx insurance denials - Top Class Actions",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOLWVwbGxkd1IyV3Fmemx2WEJ2M016Mk91TEJwN3U3a2k1SUZBVnBGOGh2dnFCc3VQRUJtR3d0Q0JMLUZOVmxPVVpZTE9HdzZUNlNnVThjX2JFUzR6aDVTZ3g0SzVQd0dya0V1am5YS0szdWxEY2VMSDN6Q1VlX19oaEZyc2drQXhuN3FCS2pPaTNndy11RXNwX3RnUlpfX2hhdEFMcWhaTFg5cWNwWjNKYXJLYTlFanQxYWhYamFSamNPTE5VOHhDYkNB?oc=5",
-          "source": "Top Class Actions",
-          "published": "2026-12-18T15:00:00+00:00",
-          "published_display": "Dec 18, 2026",
-          "score": 0.92,
-          "reason": "This reports a class-action lawsuit against Cigna, a major health insurer, alleging improper insurance denials—a core payer litigation matter directly relevant to revenue-cycle enforcement and claims-denial disputes.",
-          "summary": "A class-action lawsuit against Cigna seeks certification over allegations of improper PxDx (prescription drug) insurance denials. The litigation addresses systematic claims-denial practices by the insurer, which directly impacts provider revenue realization and member access to covered benefits. Revenue-cycle teams should monitor this case as outcomes could establish precedent for how payers must process and adjudicate prescription-related claims, potentially affecting denial-appeal processes and payment timelines across the organization.",
+          "title": "<a href=\"https://www.fiercehealthcare.com/payers/2027-outlook-medicare-advantages-star-ratings-set-more-volatility\" hreflang=\"en\">2027 Outlook: Medicare Advantage's star ratings set for more volatility</a>",
+          "url": "https://www.fiercehealthcare.com/payers/2027-outlook-medicare-advantages-star-ratings-set-more-volatility",
+          "source": "Fierce Healthcare",
+          "published": null,
+          "published_display": "undated",
+          "score": 0.72,
+          "reason": "The item discusses Medicare Advantage insurers pursuing legal action against CMS over star-rating methodology changes, which falls within the scope of payer litigation and regulatory enforcement involving major health insurers.",
+          "summary": "Medicare Advantage insurers are increasingly turning to legal challenges to contest CMS star-rating methodology changes that have caused volatile score fluctuations year-over-year. The excerpt indicates this litigation trend is expected to continue as CMS implements additional policy modifications. Star-rating volatility directly affects MA plan competitiveness, enrollment, and revenue, making regulatory and legal disputes over rating methodologies significant for payers and their revenue-cycle operations.",
           "also": []
         }
       ]

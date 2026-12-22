@@ -1,0 +1,50 @@
+{
+  "generated_at": "2026-12-22T13:03:21.585973+00:00",
+  "topic_count": 2,
+  "item_count": 3,
+  "topics": [
+    {
+      "name": "No Surprises Act Litigation",
+      "items": [
+        {
+          "title": "CMS opens petition period for organization seeking recertification as independent dispute resolution entity - American Hospital Association",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxORmhzNWtrbXhHRjVDUWNnbGUzMkMwRV9JWExzc2wzM0JTNjhQRFdkYkZKS2pIa0pOR0oyMnNYT3FXNmd1NXIxTW12akZfNWdSZElCeTZSOUNwQW9nMnFGbnBObm9KLWNjZHpMTWswSXBhSEtpbmVMVDVuMzI1Z25DUDVXV2lPdzEtNzZsQUoyX1lsdElKVEZCUTRILVpCbWRoeS1RRHpkSHV3Zzh5N0R6ak4ta0tYeVNhOFFNbUxER1A3el9zRnRUclZmMU1JZW9TSm1GWTVNZUg4TEZIWHc?oc=5",
+          "source": "American Hospital Association",
+          "published": "2026-12-22T03:27:42+00:00",
+          "published_display": "Dec 22, 2026",
+          "score": 0.85,
+          "reason": "The item directly addresses CMS administrative action regarding Independent Dispute Resolution (IDR) entity certification under the No Surprises Act, which is a core component of NSA implementation and directly affects revenue-cycle operations.",
+          "summary": "CMS has opened a petition period for organizations seeking recertification as Independent Dispute Resolution (IDR) entities under the No Surprises Act. IDR entities are third-party arbitrators who resolve payment disputes between insurers and healthcare providers when no agreement is reached on out-of-network claim amounts. This recertification process directly impacts the No Surprises Act's balance-billing protections and the dispute resolution mechanism that healthcare revenue-cycle teams rely on for claim payment determinations. The specific petition period details and deadline are not provided in the excerpt, but this represents an operational development in NSA implementation affecting provider access to IDR services.",
+          "also": []
+        }
+      ]
+    },
+    {
+      "name": "Payer Litigation & Enforcement",
+      "items": [
+        {
+          "title": "Weekly Recap: UnitedHealth lawsuit dismissed and 2027 revenue forecast trails consensus - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOemplTmtSbE1xZXRJQVVlX29Zc09ydUdidkVSM1BfdWRtYm96Nk5fNGxOcjZGZXVJb0NMZk81RU1xV21mOW9LNVdrV093V1NtRGR5bnZ4ajYwdl8wYkZ4dGpENlVaUUl1RDdhQkIxODNoTkpWekhIMkZ6Yl9NT2lFSWRpWUZ3Q05GYzQ3SUJaVG5ISGNRZjJlR2ZsZWN6Z09Ed0tCdFNoblRCOUlnMUltc1MxWURIS0loUGIxMjIzQVdhVG44RzFkaW1aS0JiakJWV0pLYV9wMHlaejhYVmMwM3p3?oc=5",
+          "source": "TradingView",
+          "published": "2026-12-21T11:00:00+00:00",
+          "published_display": "Dec 21, 2026",
+          "score": 0.85,
+          "reason": "The item reports dismissal of a UnitedHealth lawsuit, which constitutes a litigation outcome involving a major payer and falls directly within the payer litigation enforcement topic.",
+          "summary": "A lawsuit against UnitedHealth was dismissed, though the article excerpt does not specify the nature of the suit, filing court, or dismissal details. The item also notes that UnitedHealth's 2027 revenue forecast trailed analyst consensus expectations, which is secondary market-performance data. Revenue-cycle teams should track the litigation dismissal outcome, though the excerpt lacks specifics on the claims involved or whether this affects ongoing enforcement or similar disputes; teams would need to access the full article for details on the suit's subject matter and implications.",
+          "also": []
+        },
+        {
+          "title": "<a href=\"https://www.fiercehealthcare.com/payers/2027-outlook-medicare-advantages-star-ratings-set-more-volatility\" hreflang=\"en\">2027 Outlook: Medicare Advantage's star ratings set for more volatility</a>",
+          "url": "https://www.fiercehealthcare.com/payers/2027-outlook-medicare-advantages-star-ratings-set-more-volatility",
+          "source": "Fierce Healthcare",
+          "published": null,
+          "published_display": "undated",
+          "score": 0.72,
+          "reason": "The item discusses Medicare Advantage insurers pursuing legal action against CMS over star-rating methodology changes, which falls within the scope of payer litigation and regulatory enforcement involving major health insurers.",
+          "summary": "Medicare Advantage insurers are increasingly turning to legal challenges to contest CMS star-rating methodology changes that have caused volatile score fluctuations year-over-year. The excerpt indicates this litigation trend is expected to continue as CMS implements additional policy modifications. Star-rating volatility directly affects MA plan competitiveness, enrollment, and revenue, making regulatory and legal disputes over rating methodologies significant for payers and their revenue-cycle operations.",
+          "also": []
+        }
+      ]
+    }
+  ]
+}
