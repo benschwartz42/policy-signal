@@ -1,20 +1,64 @@
 {
-  "generated_at": "2026-12-22T13:03:21.585973+00:00",
+  "generated_at": "2026-12-23T13:04:04.908807+00:00",
   "topic_count": 2,
-  "item_count": 3,
+  "item_count": 8,
   "topics": [
     {
       "name": "No Surprises Act Litigation",
       "items": [
         {
-          "title": "CMS opens petition period for organization seeking recertification as independent dispute resolution entity - American Hospital Association",
-          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxORmhzNWtrbXhHRjVDUWNnbGUzMkMwRV9JWExzc2wzM0JTNjhQRFdkYkZKS2pIa0pOR0oyMnNYT3FXNmd1NXIxTW12akZfNWdSZElCeTZSOUNwQW9nMnFGbnBObm9KLWNjZHpMTWswSXBhSEtpbmVMVDVuMzI1Z25DUDVXV2lPdzEtNzZsQUoyX1lsdElKVEZCUTRILVpCbWRoeS1RRHpkSHV3Zzh5N0R6ak4ta0tYeVNhOFFNbUxER1A3el9zRnRUclZmMU1JZW9TSm1GWTVNZUg4TEZIWHc?oc=5",
-          "source": "American Hospital Association",
-          "published": "2026-12-22T03:27:42+00:00",
+          "title": "Another No Surprises Act Update: Texas Court Vacates Rules And Guidance Related To The \"Qualified Payment Amount\" - Legal 500",
+          "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxPWktaQy1EM2dIZmt4THNqd09uWko3akFLX213dXJTQVV2VjViUEI1U3hmREFwRllOaWhaT3ZITHkyU0N3VlNlZHFiWmdkOFE4LUFZb3pUc2hISkltNjdyLXZLSHlSc3NXY0w0Q1llXzlBR0Z0WU5IMWZRS1l3eTNsNWdtd3lxSkZ2VXFUelZ5YXBuRjVtaUVrYWpHNVhGbnVuSkdXcjJIYnQ3NzNCRXV4RllsYl9UeWc2U0dtUWRuby1TTHlocHNlOE56Q2o4UWlYRWJRWFNocVUtc183dEVrVEV4MkdzLUt1RkltbzdjLXFCUXhnZEZhYUNaZ1R5d3BkRkllYjBmdUpIWmV1bDNQY2lHVmJpS3FJYlFaUmNRTU9rSGst?oc=5",
+          "source": "Legal 500",
+          "published": "2026-12-17T19:37:52+00:00",
+          "published_display": "Dec 17, 2026",
+          "score": 0.95,
+          "reason": "This item directly concerns federal No Surprises Act litigation and a court decision vacating HHS rules and guidance on the Qualified Payment Amount (QPA), a core component of the IDR process and balance-billing framework.",
+          "summary": "A Texas court has vacated HHS rules and guidance related to the \"Qualified Payment Amount\" (QPA) under the No Surprises Act. The QPA is a critical metric used in the Independent Dispute Resolution process to determine appropriate payment levels and prevent surprise bills. This court decision effectively removes federal regulatory guidance on how QPA is calculated and applied, creating uncertainty for health plans, providers, and third-party administrators responsible for administering the IDR process and ensuring compliance with balance-billing protections. Revenue-cycle teams must monitor how this ruling affects their ability to defend QPA determinations in disputes and may need to adjust payment methodologies pending regulatory clarification.",
+          "also": []
+        },
+        {
+          "title": "Providers get upwards of 500% of Medicare rates from No Surprises arbitration",
+          "url": "https://www.healthcaredive.com/news/providers-get-upwards-of-500-of-medicare-rates-from-no-surprises-arbitrati/886562/",
+          "source": "Healthcare Dive",
+          "published": "2026-12-22T15:18:15+00:00",
           "published_display": "Dec 22, 2026",
           "score": 0.85,
-          "reason": "The item directly addresses CMS administrative action regarding Independent Dispute Resolution (IDR) entity certification under the No Surprises Act, which is a core component of NSA implementation and directly affects revenue-cycle operations.",
-          "summary": "CMS has opened a petition period for organizations seeking recertification as Independent Dispute Resolution (IDR) entities under the No Surprises Act. IDR entities are third-party arbitrators who resolve payment disputes between insurers and healthcare providers when no agreement is reached on out-of-network claim amounts. This recertification process directly impacts the No Surprises Act's balance-billing protections and the dispute resolution mechanism that healthcare revenue-cycle teams rely on for claim payment determinations. The specific petition period details and deadline are not provided in the excerpt, but this represents an operational development in NSA implementation affecting provider access to IDR services.",
+          "reason": "This article directly addresses outcomes and financial impacts of the No Surprises Act's Independent Dispute Resolution (IDR) process, a core implementation mechanism covered under the litigation and enforcement topic.",
+          "summary": "According to Healthcare Dive, providers are receiving arbitration awards under the No Surprises Act's Independent Dispute Resolution process that exceed Medicare rates by over 500% in certain service lines, substantially surpassing pre-law in-network pricing benchmarks. The article documents that IDR outcomes are generating significantly higher provider payments than anticipated by regulators and stakeholders. This outcome pattern is relevant to revenue-cycle teams because it demonstrates how IDR arbitrators are interpreting and applying the Act's dispute resolution standards, which affects expected reimbursement levels and dispute resolution strategy for out-of-network claims.",
+          "also": []
+        },
+        {
+          "title": "Key Takeaways From Executive Order On Surprise Billing - Legal 500",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNLWRtRmczWS02b0MyN1d4WUE2ZHF1R21kcm10d3FBQWZzWGRrTlF6LWFBWVBHbXU1TzU1VEF6T3JlUnJGdExLUjlNNjFfZmlSSGdwakUta2NwUm50cW8tQUxJdDV4N3d5U2IwQk1WZHJOV001LUtDS0ZzcnVCcGNFcHVQRmE3LUNBVmNXbWdUWVRkd0FodF8xQzc2bWJqeTNNYkpUWWxBODVlSW1mc1dBeGpkdzBqdTZxeGNaenpacU1XVS1PbjlvY0hPelRhS1J5MGkteG9EQzExUQ?oc=5",
+          "source": "Legal 500",
+          "published": "2026-12-17T19:43:24+00:00",
+          "published_display": "Dec 17, 2026",
+          "score": 0.85,
+          "reason": "An Executive Order on surprise billing directly impacts No Surprises Act implementation and may signal regulatory or enforcement direction that affects revenue-cycle operations and IDR processes.",
+          "summary": "Legal 500 published key takeaways from an Executive Order addressing surprise billing, which relates to the federal No Surprises Act framework. The piece highlights actionable points from the Executive Order that affect how surprise billing protections are implemented and enforced. This development is relevant to revenue-cycle teams because Executive Orders can reshape regulatory priorities, IDR procedures, and balance-billing compliance requirements that directly impact claims processing, payment denials, and dispute resolution workflows. The specific provisions and effective dates would need to be reviewed in the full article to determine operational impacts on billing practices.",
+          "also": []
+        },
+        {
+          "title": "The No Surprises Act Independent Dispute Resolution Process; 2023 Federal Status Update And 2022 Fourth Quarter Report - Legal 500",
+          "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxNZWZLQ2tMRENsazJPSlVfUHJfVWE2OUNRNWo1TXlfcUt1NWN6UVdHVnUxNjZVVHN3YXN1RXo1N0dkVEtnQWRmVmh0NERNNlhydnNtbFM2bzNLalkzQXRURjhwbkRiTDJ2SXljUGRQdms0YWtNa2dreDJkYXVWSmxlT0ZqckIwSkJta01mTkV6cmI5LVNSdlI3eDBPYktFbEdTaDdvdS1VV0lBcHRxSGllLXZQbEM2WnFQazNOczd6M0NmclBUaU1FSl9lWU5KZDhuc0dLTWRPcE5PUzc0UmtpS1UxMW8wa1doSUxHOW90ZG5Fa3J4TG9ieFlDOVFnYy1iX19laHBuTEZBSmZYeHFJMXB5dGdzZHc0VUZBSnNkdi1hcFBSTkZ0UDNzX3NfaUU?oc=5",
+          "source": "Legal 500",
+          "published": "2026-12-17T01:46:15+00:00",
+          "published_display": "Dec 17, 2026",
+          "score": 0.85,
+          "reason": "The item directly addresses the No Surprises Act's Independent Dispute Resolution process and provides a federal status update with quarterly reporting data, which are core components of NSA implementation and rulemaking that revenue-cycle teams monitor.",
+          "summary": "Legal 500 published a 2023 federal status update and 2022 fourth quarter report on the No Surprises Act's Independent Dispute Resolution (IDR) process, the mechanism through which payers and providers resolve out-of-network billing disputes. The report provides current federal-level data on IDR implementation and performance metrics from Q4 2022, covering how the NSA's core dispute-resolution framework is functioning across the healthcare system. This directly impacts revenue-cycle operations because the IDR process determines how disputed claims are resolved and which party bears financial responsibility. Revenue-cycle teams use such status updates and quarterly data to understand IDR trends, compliance requirements, and operational benchmarking as the process matures.",
+          "also": []
+        },
+        {
+          "title": "CBO Report Shows Senate's Bipartisan Bill On Surprise Billing, Drug Prices, Transparency, And More Would Result In Deficit Decrease - Legal 500",
+          "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxQenlBenFSMktIT2Z2RFk1ZEZNbjZDU3VqWl85N0Itdm5kMGx4aTZmNW81bDlvaVJIb1V4aVBvMFlnOXk5RTJseTdoZXNPaEd1SjYzY0RGTjNMRWxLckJYcDVtcWhNZTdSYUtwUDNPcEdvWGJWQ3BjbkgzOTl4dVJacmNfbmJLWmEwRVYxSmdDeXV0RTBuajNYQXZFdndBMV9IQmwzOFVxUm05QTllQmtoN0lzYUVjS29DNXBNU0JvbV9NMmNONkFBZjBSckpOV0NnRG5VUjM4UjB1dGtJdHVEaFhBRlYzdzlRa1BGY0paUXFQNTVMMjRaS2RvODRhYXpKckFTazVhLXlfUVNpMFN1QWlRSW9sVGRzUXBEYmljMndrbW9nenl0Zlc0LTRJbGV6RkRwbTZHdDZSRlZ0?oc=5",
+          "source": "Legal 500",
+          "published": "2026-12-22T21:33:27+00:00",
+          "published_display": "Dec 22, 2026",
+          "score": 0.72,
+          "reason": "The item discusses a Senate bipartisan bill addressing surprise billing (a core No Surprises Act component), and CBO scoring of its fiscal impact, which is relevant to understanding legislative developments affecting the No Surprises Act framework, though the excerpt lacks specific rule changes, effective dates, or enforcement details.",
+          "summary": "A Congressional Budget Office report evaluated a Senate bipartisan bill that includes provisions on surprise billing, drug prices, and healthcare transparency, finding it would result in a net deficit decrease. The bill addresses surprise billing protections—a key component of the No Surprises Act regulatory framework. While the excerpt does not specify the bill name, effective date, or concrete changes to existing rules, it reflects ongoing legislative efforts to strengthen balance-billing protections and healthcare cost containment. This is relevant to revenue-cycle teams as it signals potential federal policy shifts that could affect surprise billing liability and billing practices.",
           "also": []
         }
       ]
@@ -23,25 +67,42 @@
       "name": "Payer Litigation & Enforcement",
       "items": [
         {
-          "title": "Weekly Recap: UnitedHealth lawsuit dismissed and 2027 revenue forecast trails consensus - TradingView",
-          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOemplTmtSbE1xZXRJQVVlX29Zc09ydUdidkVSM1BfdWRtYm96Nk5fNGxOcjZGZXVJb0NMZk81RU1xV21mOW9LNVdrV093V1NtRGR5bnZ4ajYwdl8wYkZ4dGpENlVaUUl1RDdhQkIxODNoTkpWekhIMkZ6Yl9NT2lFSWRpWUZ3Q05GYzQ3SUJaVG5ISGNRZjJlR2ZsZWN6Z09Ed0tCdFNoblRCOUlnMUltc1MxWURIS0loUGIxMjIzQVdhVG44RzFkaW1aS0JiakJWV0pLYV9wMHlaejhYVmMwM3p3?oc=5",
-          "source": "TradingView",
-          "published": "2026-12-21T11:00:00+00:00",
-          "published_display": "Dec 21, 2026",
+          "title": "Lawsuit to Target Medigap Insurers Who Underpay for Mental Health Treatment - Psychiatry Online",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE91cHpvWi1nWkJFZ3FFYnJydlUyenFVc0M2aXNOejdSSDdVNjM2cGhURzJ5RWljTVYxaDdlSy00SWNqZjlyVUl6N0E5bmxFM0JIdDkzUWJGeHpBQlFwZFQ4bzdPRkdwQURXXzZRMw?oc=5",
+          "source": "Psychiatry Online",
+          "published": "2026-12-08T08:00:00+00:00",
+          "published_display": "Dec 08, 2026",
           "score": 0.85,
-          "reason": "The item reports dismissal of a UnitedHealth lawsuit, which constitutes a litigation outcome involving a major payer and falls directly within the payer litigation enforcement topic.",
-          "summary": "A lawsuit against UnitedHealth was dismissed, though the article excerpt does not specify the nature of the suit, filing court, or dismissal details. The item also notes that UnitedHealth's 2027 revenue forecast trailed analyst consensus expectations, which is secondary market-performance data. Revenue-cycle teams should track the litigation dismissal outcome, though the excerpt lacks specifics on the claims involved or whether this affects ongoing enforcement or similar disputes; teams would need to access the full article for details on the suit's subject matter and implications.",
+          "reason": "This item reports a lawsuit targeting Medigap insurers for underpaying mental health claims, which falls directly under payer litigation and enforcement involving claims-denial and downcoding disputes.",
+          "summary": "A lawsuit is being filed against Medigap insurers for systematically underpaying mental health treatment claims. The action targets insurers' alleged practice of reimbursing psychiatric services at rates below what is owed to providers, constituting a claims-denial and downcoding enforcement matter. This litigation affects revenue-cycle operations by challenging payer reimbursement practices that reduce provider payments for mental health services covered under Medigap supplemental policies. The case is significant for revenue-cycle teams managing mental health provider contracts and claim reimbursement rates under these policies.",
           "also": []
         },
         {
-          "title": "<a href=\"https://www.fiercehealthcare.com/payers/2027-outlook-medicare-advantages-star-ratings-set-more-volatility\" hreflang=\"en\">2027 Outlook: Medicare Advantage's star ratings set for more volatility</a>",
-          "url": "https://www.fiercehealthcare.com/payers/2027-outlook-medicare-advantages-star-ratings-set-more-volatility",
-          "source": "Fierce Healthcare",
-          "published": null,
-          "published_display": "undated",
+          "title": "That Health Insurance Portal May Not Be So Private",
+          "url": "https://kffhealthnews.org/health-industry/insurers-privacy-personal-sensitive-data-sharing-lawsuits-member-portals/",
+          "source": "KFF Health News",
+          "published": "2026-12-23T10:00:00+00:00",
+          "published_display": "Dec 23, 2026",
+          "score": 0.78,
+          "reason": "This reports class action litigation against health insurers involving alleged data privacy violations and member harm, which falls within payer litigation and enforcement actions.",
+          "summary": "Four class action lawsuits allege that health insurance companies unlawfully monitor and share member data without authorization, with the insurers filing motions to dismiss the cases. While the excerpt does not specify which payers, state/court venues, or specific financial stakes, these suits represent enforcement actions against payer practices that directly affect member trust and potential regulatory liability. Health insurance companies are contesting the allegations and seeking dismissal rather than settlement at this stage. This matters to revenue-cycle teams as payer litigation and enforcement actions—particularly those involving member data handling and privacy violations—can signal broader regulatory risk and potential operational/reputational consequences that may influence contracting relationships and payment policy stability.",
+          "also": [
+            {
+              "title": "Your health insurance portal may not be so private, lawsuits allege - The Washington Post",
+              "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQd0haY1NqMG9BYnBtb3E3ZEtaeDVrTUplcWswYVpfSHBZSThFUXVCRzNoemFPQ05ENFlBOWdiX3lhWDRmdjJla2pBUEd4bmdhdnRRaWlzN3NNNVN4ejNKaG96MlQ0SngwY0JNenltSWtwVXcxU0Y1T1BaYzdyLWNoYmQyc3JnczJlQXZ1aHlFTy1JUUFzSGc4QzlBUnpQcGZzWEFPSlgzZFY3Nkh2NjZvQ2Q5U2hCR2c?oc=5",
+              "source": "The Washington Post"
+            }
+          ]
+        },
+        {
+          "title": "Class Action Lawsuit Alleges Reimbursement Shenanigans - Orthopedics This Week",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTzh4VDMtVUFyejFSMzc4MDFMc0VKNTBVZmgzaFo2QVR1UklBRDI2Z2ZjNkFxNG1hSlpUWWF4enRiS3NEYXgyaWNRdlRMcHJOdnVVcUxuWGpmM3FtTndXSy1JOE55N0tzVTNDZFJ5Mm5ObEVaOThxUzJXajd2Q19lZ0poRDNtUlM4TUE?oc=5",
+          "source": "Orthopedics This Week",
+          "published": "2026-12-22T01:58:17+00:00",
+          "published_display": "Dec 22, 2026",
           "score": 0.72,
-          "reason": "The item discusses Medicare Advantage insurers pursuing legal action against CMS over star-rating methodology changes, which falls within the scope of payer litigation and regulatory enforcement involving major health insurers.",
-          "summary": "Medicare Advantage insurers are increasingly turning to legal challenges to contest CMS star-rating methodology changes that have caused volatile score fluctuations year-over-year. The excerpt indicates this litigation trend is expected to continue as CMS implements additional policy modifications. Star-rating volatility directly affects MA plan competitiveness, enrollment, and revenue, making regulatory and legal disputes over rating methodologies significant for payers and their revenue-cycle operations.",
+          "reason": "The item reports a class action lawsuit alleging improper reimbursement practices by payers against orthopedic providers, which falls within payer litigation and claims-denial/downcoding enforcement actions affecting revenue cycle.",
+          "summary": "A class action lawsuit has been filed alleging reimbursement improprieties by a payer against orthopedic providers. The excerpt does not provide specific details regarding the defendant payer entity, the named plaintiff(s), the jurisdiction, filing date, specific allegations, damages sought, or current status of the litigation. Orthopedic practices and their revenue-cycle teams are directly affected by reimbursement disputes and downcoding allegations, making payer litigation outcomes material to claims processing, appeal strategies, and financial forecasting. Revenue-cycle professionals should monitor this case's development for potential settlement patterns or precedent-setting rulings on orthopedic reimbursement practices.",
           "also": []
         }
       ]
