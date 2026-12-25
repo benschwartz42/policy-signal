@@ -1,36 +1,20 @@
 {
-  "generated_at": "2026-12-24T13:03:22.332359+00:00",
-  "topic_count": 3,
-  "item_count": 4,
+  "generated_at": "2026-12-25T13:03:14.813459+00:00",
+  "topic_count": 2,
+  "item_count": 3,
   "topics": [
     {
       "name": "No Surprises Act Litigation",
       "items": [
         {
-          "title": "What the $22.4B in No Surprises Act awards mean for employers - BenefitsPRO",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTUFwX2tEY2JsQVFWZ0RtS3ZuZE5fOHI2RUE3ZzdvU1A2b3hDX1A3ZFk4LUM3LUF0YWowU0JKN1Z4ZTNBanlmU1dqcWxmVmd6ZFUyQWItVHJJRUxhMHFNMVk0NG9CejRDeDNrdmVrd3dHUkpaZEpPc1hGQXF3WUFXRENuR09OblBQOFJaVzItMzA2UDAzZ0FROFk0bw?oc=5",
-          "source": "BenefitsPRO",
-          "published": "2026-12-21T17:03:02+00:00",
-          "published_display": "Dec 21, 2026",
+          "title": "Employers Face Increase In Disputes Under No Surprises Act, Drastically Higher Payments - Legal 500",
+          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQRlI1Njc1V19GZGxUTEQxakZyRzNRbmZob1Q2aUE5ZDZkN1lxc1NuVVp6dnlCbk5zeWRONW9objZmMnBJMExDaXF6RXlySW9hdjNZeW5CRGp2aV9wSGJMMllvSjNPNFh0dzZ0ZWgxU3lILXN1ZXg1cTFsYkRnemdoTDRYMHctc1BKdy1HRzNETS1MRnM4U1U3WHJINGVEelJ1Sm9jZm1vYXplcVIyUUNKVldNeVJJbURMbFhQSG1SM0NmMTFpYmFuQ29JcGlESHlXZzU2dktZQVd2ZmdUUTRlNHFkb3RyMGxyUzNHVw?oc=5",
+          "source": "Legal 500",
+          "published": "2026-12-24T19:40:58+00:00",
+          "published_display": "Dec 24, 2026",
           "score": 0.75,
-          "reason": "The article addresses quantifiable outcomes and financial impacts of No Surprises Act implementation, which directly affects revenue-cycle operations and cost management, though the excerpt alone does not reveal specific regulatory or litigation details.",
-          "summary": "BenefitsPRO reports on $22.4 billion in No Surprises Act awards and their implications for employer-sponsored health plans. The article examines how these financial outcomes from the law's implementation affect employer costs and benefits administration. This matters for revenue-cycle teams as the No Surprises Act fundamentally reshapes balance-billing claims processing, IDR dispute outcomes, and employer liability exposure, requiring operational adjustments to claims handling and financial forecasting.",
-          "also": []
-        }
-      ]
-    },
-    {
-      "name": "Federal IDR",
-      "items": [
-        {
-          "title": "FHAS Recertified as a Federal Independent Dispute Resolution Entity - St. Cloud Times",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPWWg2N25fc08tc2IzeGpNWEU3MnYyR0dWM2liRUxzY2hfb0ZiajIwYzhFb09CZk5kdXhZay1MU1EwTW5rdnZrcEhOdWE0cUI2cURZc2VMVWtaU1BLN1pXaUhJdC1zOGtQMk04aHhpeU1QcUlWZzkxbkxSN3Rmc1REWkg1ZWU0cXB2dUttMmo5eHRySzJOLUdoZFBoR2YxM25tTGluNWNScndWQUVTSndsTVFyQ0hjUjE1cXdN?oc=5",
-          "source": "St. Cloud Times",
-          "published": "2026-12-23T13:55:03+00:00",
-          "published_display": "Dec 23, 2026",
-          "score": 0.85,
-          "reason": "FHAS recertification as a federal IDRE is directly relevant to IDR operations and the pool of certified arbitrators who administer the No Surprises Act dispute resolution process.",
-          "summary": "FHAS (Florida Hospital Association Services) has been recertified as a federal Independent Dispute Resolution Entity (IDRE) under the No Surprises Act. IDREs are certified arbitrators authorized by CMS to resolve out-of-network payment disputes between providers and payers. This recertification ensures FHAS maintains its qualified status to arbitrate federal IDR cases. The recertification is relevant to revenue-cycle teams as it affects the available pool of certified arbitrators handling claim disputes and may influence case assignment and dispute resolution timelines.",
+          "reason": "The item directly addresses impacts of the No Surprises Act implementation, specifically employer disputes and payment outcomes under the law, which is central to revenue-cycle operations and NSA enforcement.",
+          "summary": "According to Legal 500, employers are experiencing a significant increase in disputes under the No Surprises Act with drastically higher payment amounts resulting from these disputes. The article indicates that the Independent Dispute Resolution (IDR) process established by the No Surprises Act is generating elevated dispute volumes and payment obligations for employers navigating the law's protections against balance billing. This development directly affects revenue-cycle teams managing claim denials, appeals, and payment reconciliation processes under NSA requirements, as increased dispute frequency and payment outcomes reshape the financial and operational landscape of balance-billing compliance.",
           "also": []
         }
       ]
@@ -39,25 +23,25 @@
       "name": "Payer Litigation & Enforcement",
       "items": [
         {
-          "title": "Aetna's \"Fraud Scheme\" Lawsuit Against Radiology Group Highlights Health Plans' Resistance To Private-Equity-Backed Providers - Legal 500",
-          "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxQQ2FUbWpXWllxRXltVlQzMzhEV0hyLVpVUEVSREZ0VFYzdTVRMDliOFAyMkYyNW9JOTU0Qkd3ZmhBX21GTkFvUEZDYzZkSk82UENESWNTZmxDZkVoSy1Tc0hfSHZySHVaY3hRSWlab211Qzl6T2pwNVA1RUV3NzhtbTVyR1V6X3Q4TlRFTi1hUThUaVNvUk4yT2tNUkZtbFd6dkNQeHRCRWwzNWZxSk45WHc5aG5oaFRHLV9XTUpIUEx4VkE5MUpJbk1DTWRGdENMbDU5Q3IxNTJhZGczOWY3Y3pmUS01ckNudWFQbG9kWG85ekhJSG5YbzFCOTN4cEJvNWxrd01qQzJORjZ2amJxbmdtUkR0R0tBNGYzNlUzYS12SmdtWU8w?oc=5",
-          "source": "Legal 500",
-          "published": "2026-12-06T03:57:55+00:00",
-          "published_display": "Dec 06, 2026",
-          "score": 0.92,
-          "reason": "This article directly reports a lawsuit by Aetna (a major payer) against a provider, which falls squarely within payer litigation and enforcement topics.",
-          "summary": "Aetna has filed a lawsuit against a radiology group, alleging a fraud scheme, highlighting health plans' broader resistance to private-equity-backed providers. The case illustrates tensions between payers and PE-backed provider groups, which may affect how payers evaluate and contract with such entities. This litigation is relevant to revenue-cycle teams as it reflects potential enforcement actions and contractual disputes that payers may pursue against provider organizations, particularly those with PE ownership structures, which could impact network participation, payment disputes, and provider compliance obligations.",
+          "title": "CMS fines UnitedHealth $2 million over Medicare Advantage overcharges - Healthcare Finance News",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNYWdRWUxZMWZVLVNKSFBGdVIwZkFjQ01PNnNneldQSHdZQl8zSGlXT2ZNR0RMdFJzV0dCVEE2XzFhQTBTRldVcDM0YThGamtvVnV3R0xGV1ZoT2d0ZGpRd0JKMGwtZ0xDbXpoYXZpYl9yWkdOWENvX1BWZC1XWUZuOWplYTNHYXIzNVdEb2wxVjg2cHFIdFRpU0JNMUVtdzVhenZkSnRYWmMtcjdhem4wdg?oc=5",
+          "source": "Healthcare Finance News",
+          "published": "2026-12-22T15:41:27+00:00",
+          "published_display": "Dec 22, 2026",
+          "score": 0.95,
+          "reason": "This reports a CMS regulatory enforcement action and financial penalty against a major payer (UnitedHealth) for Medicare Advantage billing violations, which directly matches the topic's scope of payer litigation and regulatory enforcement.",
+          "summary": "CMS imposed a $2 million fine against UnitedHealth for Medicare Advantage overcharges, representing a regulatory enforcement action by the Centers for Medicare & Medicaid Services against one of the nation's largest health insurers. This penalty affects UnitedHealth's Medicare Advantage operations and reflects CMS enforcement of proper billing and coding compliance. The action is relevant to revenue-cycle teams as it demonstrates regulatory scrutiny of payer billing practices and sets enforcement precedent that may influence broader compliance expectations across the Medicare Advantage program.",
           "also": []
         },
         {
-          "title": "Medicare Advantage accounts for 83% of claims denials at rural health system: Report - HealthExec",
-          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxObmpQTFF5eFVHbDN1TlFKZG5zMUhvbVJjd25WSHVPMkY1OG5yeURTY2tlUW9kbXJyVDBOQ2FjYkMxYlFfckZDeUJmLUM1WWdlRDVtalVQb18xRHNEMlNOS0daczMtcGpKRTQ0QWJEdmVIaFBWMEY3ZWN1Q2JSbHpJY0g5NkYtSy1lWEZsU2NlaXZnV3RqUjZJOFVkMXZMUW9LWE1tRW82Tmk1cnlUenJWR19wb1VKeC1wNlBFWG95aW55NmljZDdKQ1AzQzFkdFhQWXMzUnNDbENvT2Nuc1E?oc=5",
-          "source": "HealthExec",
-          "published": "2026-12-23T19:37:27+00:00",
-          "published_display": "Dec 23, 2026",
-          "score": 0.72,
-          "reason": "This report documents a pattern of claims denials by Medicare Advantage payers affecting a rural health system, which is relevant to payer enforcement and claims-denial litigation trends, though it does not describe an active lawsuit, ruling, or regulatory action.",
-          "summary": "A report reveals that Medicare Advantage plans are responsible for 83% of claims denials at a rural health system, highlighting a significant disparity in denial rates between MA and other payer types. This finding is relevant to revenue-cycle teams because it documents systemic claims-denial patterns by MA insurers that may indicate enforcement vulnerability or litigation risk for payers, and underscores the financial impact of MA denials on provider operations. The disproportionate denial rate suggests potential grounds for future regulatory scrutiny or litigation against Medicare Advantage insurers by affected providers, making it important for revenue-cycle teams to track and document denial patterns for potential claims disputes or class-action participation.",
+          "title": "Blue Cross antitrust lawsuit alleges insurer overcharged Michigan - Top Class Actions",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWkNJM0NzaWVoMEZKanJCY0lMMkg1TTk1V0loMjZBdjJqbXQ1bXZKT19IQkdWZTF1SHoxMUlMN3NyU241TXhzUEh4aHpFdEdzNVZTeDNFOXFrc29JUHhRZU5KVmRDTVRrV29uYlpHazcyelJDbXBNWHo2SVdTVTdCb3FIQ2VpT1d3c0xpS0J0TnNIS2RHMjBDZGkzWk93d2d3dmxaemNBWDhCQjRUS2czOVh0Y3UwcmROVDFQRzRSQTdMTWhxbnc?oc=5",
+          "source": "Top Class Actions",
+          "published": "2026-12-21T18:00:00+00:00",
+          "published_display": "Dec 21, 2026",
+          "score": 0.95,
+          "reason": "This reports an antitrust lawsuit against a major payer (Blue Cross) alleging overcharging, which is a direct example of payer litigation and regulatory enforcement within the topic's core scope.",
+          "summary": "A class action antitrust lawsuit has been filed against Blue Cross alleging the insurer overcharged customers in Michigan. The lawsuit appears to involve claims of pricing practices that violated antitrust law, though specific monetary damages, filing date, and court information are not provided in the excerpt. This litigation directly impacts revenue-cycle operations as it addresses payer billing practices and may result in settlements or regulatory actions affecting how payers reimburse or interact with providers. The case exemplifies the type of payer enforcement action that revenue-cycle teams monitor for industry precedent and potential implications for contract negotiations.",
           "also": []
         }
       ]

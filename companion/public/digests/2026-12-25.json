@@ -1,0 +1,50 @@
+{
+  "generated_at": "2026-12-25T13:03:14.813459+00:00",
+  "topic_count": 2,
+  "item_count": 3,
+  "topics": [
+    {
+      "name": "No Surprises Act Litigation",
+      "items": [
+        {
+          "title": "Employers Face Increase In Disputes Under No Surprises Act, Drastically Higher Payments - Legal 500",
+          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQRlI1Njc1V19GZGxUTEQxakZyRzNRbmZob1Q2aUE5ZDZkN1lxc1NuVVp6dnlCbk5zeWRONW9objZmMnBJMExDaXF6RXlySW9hdjNZeW5CRGp2aV9wSGJMMllvSjNPNFh0dzZ0ZWgxU3lILXN1ZXg1cTFsYkRnemdoTDRYMHctc1BKdy1HRzNETS1MRnM4U1U3WHJINGVEelJ1Sm9jZm1vYXplcVIyUUNKVldNeVJJbURMbFhQSG1SM0NmMTFpYmFuQ29JcGlESHlXZzU2dktZQVd2ZmdUUTRlNHFkb3RyMGxyUzNHVw?oc=5",
+          "source": "Legal 500",
+          "published": "2026-12-24T19:40:58+00:00",
+          "published_display": "Dec 24, 2026",
+          "score": 0.75,
+          "reason": "The item directly addresses impacts of the No Surprises Act implementation, specifically employer disputes and payment outcomes under the law, which is central to revenue-cycle operations and NSA enforcement.",
+          "summary": "According to Legal 500, employers are experiencing a significant increase in disputes under the No Surprises Act with drastically higher payment amounts resulting from these disputes. The article indicates that the Independent Dispute Resolution (IDR) process established by the No Surprises Act is generating elevated dispute volumes and payment obligations for employers navigating the law's protections against balance billing. This development directly affects revenue-cycle teams managing claim denials, appeals, and payment reconciliation processes under NSA requirements, as increased dispute frequency and payment outcomes reshape the financial and operational landscape of balance-billing compliance.",
+          "also": []
+        }
+      ]
+    },
+    {
+      "name": "Payer Litigation & Enforcement",
+      "items": [
+        {
+          "title": "CMS fines UnitedHealth $2 million over Medicare Advantage overcharges - Healthcare Finance News",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNYWdRWUxZMWZVLVNKSFBGdVIwZkFjQ01PNnNneldQSHdZQl8zSGlXT2ZNR0RMdFJzV0dCVEE2XzFhQTBTRldVcDM0YThGamtvVnV3R0xGV1ZoT2d0ZGpRd0JKMGwtZ0xDbXpoYXZpYl9yWkdOWENvX1BWZC1XWUZuOWplYTNHYXIzNVdEb2wxVjg2cHFIdFRpU0JNMUVtdzVhenZkSnRYWmMtcjdhem4wdg?oc=5",
+          "source": "Healthcare Finance News",
+          "published": "2026-12-22T15:41:27+00:00",
+          "published_display": "Dec 22, 2026",
+          "score": 0.95,
+          "reason": "This reports a CMS regulatory enforcement action and financial penalty against a major payer (UnitedHealth) for Medicare Advantage billing violations, which directly matches the topic's scope of payer litigation and regulatory enforcement.",
+          "summary": "CMS imposed a $2 million fine against UnitedHealth for Medicare Advantage overcharges, representing a regulatory enforcement action by the Centers for Medicare & Medicaid Services against one of the nation's largest health insurers. This penalty affects UnitedHealth's Medicare Advantage operations and reflects CMS enforcement of proper billing and coding compliance. The action is relevant to revenue-cycle teams as it demonstrates regulatory scrutiny of payer billing practices and sets enforcement precedent that may influence broader compliance expectations across the Medicare Advantage program.",
+          "also": []
+        },
+        {
+          "title": "Blue Cross antitrust lawsuit alleges insurer overcharged Michigan - Top Class Actions",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWkNJM0NzaWVoMEZKanJCY0lMMkg1TTk1V0loMjZBdjJqbXQ1bXZKT19IQkdWZTF1SHoxMUlMN3NyU241TXhzUEh4aHpFdEdzNVZTeDNFOXFrc29JUHhRZU5KVmRDTVRrV29uYlpHazcyelJDbXBNWHo2SVdTVTdCb3FIQ2VpT1d3c0xpS0J0TnNIS2RHMjBDZGkzWk93d2d3dmxaemNBWDhCQjRUS2czOVh0Y3UwcmROVDFQRzRSQTdMTWhxbnc?oc=5",
+          "source": "Top Class Actions",
+          "published": "2026-12-21T18:00:00+00:00",
+          "published_display": "Dec 21, 2026",
+          "score": 0.95,
+          "reason": "This reports an antitrust lawsuit against a major payer (Blue Cross) alleging overcharging, which is a direct example of payer litigation and regulatory enforcement within the topic's core scope.",
+          "summary": "A class action antitrust lawsuit has been filed against Blue Cross alleging the insurer overcharged customers in Michigan. The lawsuit appears to involve claims of pricing practices that violated antitrust law, though specific monetary damages, filing date, and court information are not provided in the excerpt. This litigation directly impacts revenue-cycle operations as it addresses payer billing practices and may result in settlements or regulatory actions affecting how payers reimburse or interact with providers. The case exemplifies the type of payer enforcement action that revenue-cycle teams monitor for industry precedent and potential implications for contract negotiations.",
+          "also": []
+        }
+      ]
+    }
+  ]
+}
