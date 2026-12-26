@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T13:03:14.813459+00:00",
+  "generated_at": "2026-12-26T13:02:40.929577+00:00",
   "topic_count": 2,
   "item_count": 3,
   "topics": [
@@ -7,14 +7,14 @@
       "name": "No Surprises Act Litigation",
       "items": [
         {
-          "title": "Employers Face Increase In Disputes Under No Surprises Act, Drastically Higher Payments - Legal 500",
-          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQRlI1Njc1V19GZGxUTEQxakZyRzNRbmZob1Q2aUE5ZDZkN1lxc1NuVVp6dnlCbk5zeWRONW9objZmMnBJMExDaXF6RXlySW9hdjNZeW5CRGp2aV9wSGJMMllvSjNPNFh0dzZ0ZWgxU3lILXN1ZXg1cTFsYkRnemdoTDRYMHctc1BKdy1HRzNETS1MRnM4U1U3WHJINGVEelJ1Sm9jZm1vYXplcVIyUUNKVldNeVJJbURMbFhQSG1SM0NmMTFpYmFuQ29JcGlESHlXZzU2dktZQVd2ZmdUUTRlNHFkb3RyMGxyUzNHVw?oc=5",
-          "source": "Legal 500",
-          "published": "2026-12-24T19:40:58+00:00",
-          "published_display": "Dec 24, 2026",
-          "score": 0.75,
-          "reason": "The item directly addresses impacts of the No Surprises Act implementation, specifically employer disputes and payment outcomes under the law, which is central to revenue-cycle operations and NSA enforcement.",
-          "summary": "According to Legal 500, employers are experiencing a significant increase in disputes under the No Surprises Act with drastically higher payment amounts resulting from these disputes. The article indicates that the Independent Dispute Resolution (IDR) process established by the No Surprises Act is generating elevated dispute volumes and payment obligations for employers navigating the law's protections against balance billing. This development directly affects revenue-cycle teams managing claim denials, appeals, and payment reconciliation processes under NSA requirements, as increased dispute frequency and payment outcomes reshape the financial and operational landscape of balance-billing compliance.",
+          "title": "Arbitrators approved a $263M ER visit and $928K blood tests under the No Surprises Act — and consumers may pay the price - MoneyWise.com",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZXpuakhaU3Z4RlJrQ2pBU0h6VDhva3ppLUstblBYYTg1RTJVcEZfTWdNdUpwUEItdWVNN3ZpNGx0N0ZvS0JMMFlJd3FOMjh3RXJlY1dSOGVoSWpsekVPbkxIMXFCanN5d09kSmxINnVhd3Q4ZEtGSEdaLUNuN0tOWXZKUlhCN1ZuTmxHU1hoMk93VE03STNEYVpQNzg?oc=5",
+          "source": "MoneyWise.com",
+          "published": "2026-12-23T10:30:14+00:00",
+          "published_display": "Dec 23, 2026",
+          "score": 0.85,
+          "reason": "The item directly addresses outcomes from the Independent Dispute Resolution (IDR) process under the No Surprises Act, showing how arbitrator decisions on specific high-dollar claims affect balance-billing protections and consumer liability.",
+          "summary": "The article reports on IDR arbitrator decisions approving exceptionally high charges—a $263 million emergency room visit and $928,000 for blood tests—under the No Surprises Act's dispute resolution process. These arbitration outcomes illustrate how the IDR mechanism can result in allowable amounts that shift costs to consumers when out-of-network providers invoke the resolution process. The cases highlight a potential vulnerability in the No Surprises Act's balance-billing protections, as arbitrators may approve charges significantly higher than typical market rates. Revenue-cycle teams should monitor how these high-dollar IDR determinations may influence their organization's negotiating position and exposure in independent dispute resolutions, particularly for emergency and ancillary services.",
           "also": []
         }
       ]
@@ -23,25 +23,25 @@
       "name": "Payer Litigation & Enforcement",
       "items": [
         {
-          "title": "CMS fines UnitedHealth $2 million over Medicare Advantage overcharges - Healthcare Finance News",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNYWdRWUxZMWZVLVNKSFBGdVIwZkFjQ01PNnNneldQSHdZQl8zSGlXT2ZNR0RMdFJzV0dCVEE2XzFhQTBTRldVcDM0YThGamtvVnV3R0xGV1ZoT2d0ZGpRd0JKMGwtZ0xDbXpoYXZpYl9yWkdOWENvX1BWZC1XWUZuOWplYTNHYXIzNVdEb2wxVjg2cHFIdFRpU0JNMUVtdzVhenZkSnRYWmMtcjdhem4wdg?oc=5",
-          "source": "Healthcare Finance News",
-          "published": "2026-12-22T15:41:27+00:00",
-          "published_display": "Dec 22, 2026",
-          "score": 0.95,
-          "reason": "This reports a CMS regulatory enforcement action and financial penalty against a major payer (UnitedHealth) for Medicare Advantage billing violations, which directly matches the topic's scope of payer litigation and regulatory enforcement.",
-          "summary": "CMS imposed a $2 million fine against UnitedHealth for Medicare Advantage overcharges, representing a regulatory enforcement action by the Centers for Medicare & Medicaid Services against one of the nation's largest health insurers. This penalty affects UnitedHealth's Medicare Advantage operations and reflects CMS enforcement of proper billing and coding compliance. The action is relevant to revenue-cycle teams as it demonstrates regulatory scrutiny of payer billing practices and sets enforcement precedent that may influence broader compliance expectations across the Medicare Advantage program.",
-          "also": []
-        },
-        {
-          "title": "Blue Cross antitrust lawsuit alleges insurer overcharged Michigan - Top Class Actions",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWkNJM0NzaWVoMEZKanJCY0lMMkg1TTk1V0loMjZBdjJqbXQ1bXZKT19IQkdWZTF1SHoxMUlMN3NyU241TXhzUEh4aHpFdEdzNVZTeDNFOXFrc29JUHhRZU5KVmRDTVRrV29uYlpHazcyelJDbXBNWHo2SVdTVTdCb3FIQ2VpT1d3c0xpS0J0TnNIS2RHMjBDZGkzWk93d2d3dmxaemNBWDhCQjRUS2czOVh0Y3UwcmROVDFQRzRSQTdMTWhxbnc?oc=5",
+          "title": "CIGNA Hit with Class Action Lawsuit Over ABA Therapy Denial - Top Class Actions",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOMUNUNi1RM1VQUk5zN3A2cUEwVmdQQ2F3VG1oN1NVUGNzMTQ2dTI2OEcxMjlTVk1MamlibmtYVE5BRjhQeW1ya0p3T3BfUnZpV25heVVaa3NjVHh5akxoQm1kU2ZUa1dlVWdKWERnMHN0SUdDenVJMVFkaHl4NjZPSmtmSzhmWk9BcTFLTEprSmtxZGFoVVM2QlZfOXFNb1BsWHVscFp2Qm5sV0hjLXBidFRFTkpwN1lJMTdrelJR?oc=5",
           "source": "Top Class Actions",
           "published": "2026-12-21T18:00:00+00:00",
           "published_display": "Dec 21, 2026",
-          "score": 0.95,
-          "reason": "This reports an antitrust lawsuit against a major payer (Blue Cross) alleging overcharging, which is a direct example of payer litigation and regulatory enforcement within the topic's core scope.",
-          "summary": "A class action antitrust lawsuit has been filed against Blue Cross alleging the insurer overcharged customers in Michigan. The lawsuit appears to involve claims of pricing practices that violated antitrust law, though specific monetary damages, filing date, and court information are not provided in the excerpt. This litigation directly impacts revenue-cycle operations as it addresses payer billing practices and may result in settlements or regulatory actions affecting how payers reimburse or interact with providers. The case exemplifies the type of payer enforcement action that revenue-cycle teams monitor for industry precedent and potential implications for contract negotiations.",
+          "score": 0.92,
+          "reason": "This reports a class action lawsuit against CIGNA, a major health insurer, involving claims denials—a core enforcement and litigation matter directly relevant to payer accountability and revenue-cycle impact.",
+          "summary": "CIGNA has been hit with a class action lawsuit alleging wrongful denials of Applied Behavior Analysis (ABA) therapy coverage. The lawsuit challenges CIGNA's claims-denial practices related to this covered mental health treatment, potentially affecting members seeking autism-spectrum and behavioral disorder treatment. This type of litigation against major payers over systematic denial patterns is significant for revenue-cycle teams because it may result in coverage policy changes, retroactive claim reprocessing obligations, and broader enforcement scrutiny of insurer approval standards.",
+          "also": []
+        },
+        {
+          "title": "Addus, Cigna Face Medicare Fraud Whistleblower Lawsuit - Top Class Actions",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVHBtdHItTnVTLWZWWTFkYlQ5UjdlejZYVkNRRlVMUHZTNDlTYnlUT3lzcnVRSlpCWlhjYk55UjRFZ2tEMHRRUjA3TFY2c1FKWlVPNGJLT204czViRmExbzhHdFY4Rlg2T1lMUHlNWE5Xemh0ZEdGYUhKc2FtNDU1bHRJdHRZUjBKYmpOZm9ndkNnTmZFakgtbEp5VERlVTJqMFE5YkR5UkpVN2JGeHkxUmdXb3VjUQ?oc=5",
+          "source": "Top Class Actions",
+          "published": "2026-12-18T15:00:00+00:00",
+          "published_display": "Dec 18, 2026",
+          "score": 0.92,
+          "reason": "This reports a whistleblower lawsuit involving Cigna, a major health insurer, alleging Medicare fraud—a direct match for payer litigation and enforcement within the topic definition.",
+          "summary": "Addus and Cigna face a Medicare fraud whistleblower lawsuit, according to Top Class Actions. The lawsuit alleges fraudulent practices related to Medicare claims or benefits administration. Whistleblower suits against payers like Cigna typically involve claims of improper claim denials, billing practices, or compliance violations that trigger federal False Claims Act liability. This enforcement action is relevant to revenue-cycle teams as it may signal emerging compliance risks, payment audit protocols, or settlement obligations affecting claims processing and reimbursement policies with major payers.",
           "also": []
         }
       ]

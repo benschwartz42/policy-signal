@@ -1,0 +1,50 @@
+{
+  "generated_at": "2026-12-26T13:02:40.929577+00:00",
+  "topic_count": 2,
+  "item_count": 3,
+  "topics": [
+    {
+      "name": "No Surprises Act Litigation",
+      "items": [
+        {
+          "title": "Arbitrators approved a $263M ER visit and $928K blood tests under the No Surprises Act — and consumers may pay the price - MoneyWise.com",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZXpuakhaU3Z4RlJrQ2pBU0h6VDhva3ppLUstblBYYTg1RTJVcEZfTWdNdUpwUEItdWVNN3ZpNGx0N0ZvS0JMMFlJd3FOMjh3RXJlY1dSOGVoSWpsekVPbkxIMXFCanN5d09kSmxINnVhd3Q4ZEtGSEdaLUNuN0tOWXZKUlhCN1ZuTmxHU1hoMk93VE03STNEYVpQNzg?oc=5",
+          "source": "MoneyWise.com",
+          "published": "2026-12-23T10:30:14+00:00",
+          "published_display": "Dec 23, 2026",
+          "score": 0.85,
+          "reason": "The item directly addresses outcomes from the Independent Dispute Resolution (IDR) process under the No Surprises Act, showing how arbitrator decisions on specific high-dollar claims affect balance-billing protections and consumer liability.",
+          "summary": "The article reports on IDR arbitrator decisions approving exceptionally high charges—a $263 million emergency room visit and $928,000 for blood tests—under the No Surprises Act's dispute resolution process. These arbitration outcomes illustrate how the IDR mechanism can result in allowable amounts that shift costs to consumers when out-of-network providers invoke the resolution process. The cases highlight a potential vulnerability in the No Surprises Act's balance-billing protections, as arbitrators may approve charges significantly higher than typical market rates. Revenue-cycle teams should monitor how these high-dollar IDR determinations may influence their organization's negotiating position and exposure in independent dispute resolutions, particularly for emergency and ancillary services.",
+          "also": []
+        }
+      ]
+    },
+    {
+      "name": "Payer Litigation & Enforcement",
+      "items": [
+        {
+          "title": "CIGNA Hit with Class Action Lawsuit Over ABA Therapy Denial - Top Class Actions",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOMUNUNi1RM1VQUk5zN3A2cUEwVmdQQ2F3VG1oN1NVUGNzMTQ2dTI2OEcxMjlTVk1MamlibmtYVE5BRjhQeW1ya0p3T3BfUnZpV25heVVaa3NjVHh5akxoQm1kU2ZUa1dlVWdKWERnMHN0SUdDenVJMVFkaHl4NjZPSmtmSzhmWk9BcTFLTEprSmtxZGFoVVM2QlZfOXFNb1BsWHVscFp2Qm5sV0hjLXBidFRFTkpwN1lJMTdrelJR?oc=5",
+          "source": "Top Class Actions",
+          "published": "2026-12-21T18:00:00+00:00",
+          "published_display": "Dec 21, 2026",
+          "score": 0.92,
+          "reason": "This reports a class action lawsuit against CIGNA, a major health insurer, involving claims denials—a core enforcement and litigation matter directly relevant to payer accountability and revenue-cycle impact.",
+          "summary": "CIGNA has been hit with a class action lawsuit alleging wrongful denials of Applied Behavior Analysis (ABA) therapy coverage. The lawsuit challenges CIGNA's claims-denial practices related to this covered mental health treatment, potentially affecting members seeking autism-spectrum and behavioral disorder treatment. This type of litigation against major payers over systematic denial patterns is significant for revenue-cycle teams because it may result in coverage policy changes, retroactive claim reprocessing obligations, and broader enforcement scrutiny of insurer approval standards.",
+          "also": []
+        },
+        {
+          "title": "Addus, Cigna Face Medicare Fraud Whistleblower Lawsuit - Top Class Actions",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVHBtdHItTnVTLWZWWTFkYlQ5UjdlejZYVkNRRlVMUHZTNDlTYnlUT3lzcnVRSlpCWlhjYk55UjRFZ2tEMHRRUjA3TFY2c1FKWlVPNGJLT204czViRmExbzhHdFY4Rlg2T1lMUHlNWE5Xemh0ZEdGYUhKc2FtNDU1bHRJdHRZUjBKYmpOZm9ndkNnTmZFakgtbEp5VERlVTJqMFE5YkR5UkpVN2JGeHkxUmdXb3VjUQ?oc=5",
+          "source": "Top Class Actions",
+          "published": "2026-12-18T15:00:00+00:00",
+          "published_display": "Dec 18, 2026",
+          "score": 0.92,
+          "reason": "This reports a whistleblower lawsuit involving Cigna, a major health insurer, alleging Medicare fraud—a direct match for payer litigation and enforcement within the topic definition.",
+          "summary": "Addus and Cigna face a Medicare fraud whistleblower lawsuit, according to Top Class Actions. The lawsuit alleges fraudulent practices related to Medicare claims or benefits administration. Whistleblower suits against payers like Cigna typically involve claims of improper claim denials, billing practices, or compliance violations that trigger federal False Claims Act liability. This enforcement action is relevant to revenue-cycle teams as it may signal emerging compliance risks, payment audit protocols, or settlement obligations affecting claims processing and reimbursement policies with major payers.",
+          "also": []
+        }
+      ]
+    }
+  ]
+}
