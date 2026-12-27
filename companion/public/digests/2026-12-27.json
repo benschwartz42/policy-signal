@@ -1,0 +1,50 @@
+{
+  "generated_at": "2026-12-27T13:02:32.335385+00:00",
+  "topic_count": 2,
+  "item_count": 3,
+  "topics": [
+    {
+      "name": "No Surprises Act Litigation",
+      "items": [
+        {
+          "title": "<a href=\"https://www.fiercehealthcare.com/payers/2027-outlook-will-policymakers-go-back-drawing-board-no-surprises-act\" hreflang=\"en\">2027 Outlook: Will policymakers go back to the drawing board on the No Surprises Act?</a>",
+          "url": "https://www.fiercehealthcare.com/payers/2027-outlook-will-policymakers-go-back-drawing-board-no-surprises-act",
+          "source": "Fierce Healthcare",
+          "published": null,
+          "published_display": "undated",
+          "score": 0.72,
+          "reason": "The item directly addresses potential policy changes to the No Surprises Act and IDR process costs, which are core implementation issues affecting revenue-cycle operations, though it appears to be forward-looking commentary rather than reporting a concrete regulatory action or litigation development.",
+          "summary": "Policymakers are considering potential revisions to the No Surprises Act framework following 2026 developments, with payers and employers raising concerns about escalating costs from the Independent Dispute Resolution (IDR) process. The article suggests debate is underway about whether the current NSA structure requires fundamental redesign. This matters for revenue-cycle teams because IDR cost dynamics and any potential regulatory overhaul could significantly affect dispute resolution expenses, claims processing timelines, and balance-billing compliance strategies moving into 2027.",
+          "also": []
+        }
+      ]
+    },
+    {
+      "name": "Payer Litigation & Enforcement",
+      "items": [
+        {
+          "title": "Aetna Refused Mental Health Coverage for Teen With Autism, Says Class Action - Top Class Actions",
+          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNelRINlhmMDNMYmNQWmFVd1dFMVZ3a1ZlTldSOElPLVBiU1g1RW0yTWU5VE9OSEtNeGtZTDhoeXpFWkFRUjlCMm9JeEZjZHptZmV2YmVQWjF6RU1sVlY3VVlabk8tQ19TQl9JM0JITjBtQmZQNERhTnFwQW1oaFdGYkpXRTJiWE9KX3k1STdnZnZua3FmNUlRVjJ0b3NVX2RldC01UE85UXJZQm9BQU12ak5BT05TLTJkeDMxN0lOSWJ6Y2ZBUlMtWjg3V2Z1cVlxVFRZcW5YaVp4azJlb3huNzltNmR1Z3FYbThYTA?oc=5",
+          "source": "Top Class Actions",
+          "published": "2026-12-26T17:15:02+00:00",
+          "published_display": "Dec 26, 2026",
+          "score": 0.92,
+          "reason": "This item reports a class action lawsuit against Aetna, a major health insurer, for claims denial related to mental health coverage, which falls squarely within payer litigation and enforcement actions.",
+          "summary": "A class action lawsuit has been filed against Aetna alleging the insurer wrongfully denied mental health coverage for a teenager with autism. The suit represents a claims-denial litigation matter against a major payer, which directly impacts revenue-cycle operations through coverage determination disputes and potential retroactive claim adjustments. This type of enforcement action can establish precedent for coverage obligations and may result in settlement payments or policy changes affecting how claims are processed and adjudicated going forward.",
+          "also": []
+        },
+        {
+          "title": "Humana, Cigna and Two Other Insurers Face Lawsuits… - inkl",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPOFRkSnVFRmF4MlZPLTFabGtLYjVWVmFnY3VBbWFZZnpRN2dVU3o2UU9PN1J1Z3hJSlVGcUZxbWo3NE5zN2RZcE52TG85QU5PRktLVk1KMXlZQl9fY09ucTRwT1JhamktN3IxTUJsZWZraTdVTWJfR2NTck81TlFMQlVqTGQ3RllWZzM5RldoQThOem9CT00zSVhyMUpfZE9kU0I3a1BqY1RPblY0V0wyUXZ0RWFxbzVrVVBuZ1RYNnNZSXIxdnRTdU52Sk1mTFZySlRidXR3?oc=5",
+          "source": "inkl",
+          "published": "2026-12-26T22:00:49+00:00",
+          "published_display": "Dec 26, 2026",
+          "score": 0.85,
+          "reason": "The item directly involves payer litigation against named major insurers (Humana and Cigna), which is a core focus of the Payer Litigation & Enforcement topic.",
+          "summary": "Humana, Cigna, and two other insurers are facing lawsuits, though the specific claims, jurisdictions, and details are not provided in this excerpt. The article title indicates active litigation against major national payers, which directly impacts revenue-cycle operations through potential changes to claims processing, payment practices, and contractual obligations. Without access to the full article content, the nature of the claims and their financial or operational implications cannot be determined.",
+          "also": []
+        }
+      ]
+    }
+  ]
+}
