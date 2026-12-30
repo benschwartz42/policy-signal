@@ -1,0 +1,39 @@
+{
+  "generated_at": "2026-12-30T13:03:19.400198+00:00",
+  "topic_count": 2,
+  "item_count": 2,
+  "topics": [
+    {
+      "name": "No Surprises Act Litigation",
+      "items": [
+        {
+          "title": "Texas Judge Vacates Additional Parts Of The No Surprises Act - Legal 500",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQeDhZSHFZMVFFZjNTUEJQN0FhVjNrMnphR01DQTJEcGlsNDVSM2MzM3JsWm1DdXBGcWwzdXRjX0I1Y1lwRUJSZkR5dkV6UHRRU241T2NFaElRZ3lUb3dsWGd2WHJqNm5RM0pDUEk1Mm9xbkJhNlRpQjdQNlhBOTJNSFc0RXRBdVZ1YlBoeE9YX3Utb01LTzhyQjBoYmlJMFlaSE9KV08yX0ZUUlRQZFJhcEQ3bTJTQVllTFFrUTJtdFpBaFFfU2ctNmJPdnZIbG9nQ1NIc2Z2cDJTV1NxeGMyenRR?oc=5",
+          "source": "Legal 500",
+          "published": "2026-12-28T20:56:31+00:00",
+          "published_display": "Dec 28, 2026",
+          "score": 0.95,
+          "reason": "This item directly concerns federal litigation affecting the No Surprises Act, specifically a court ruling that vacates portions of the law, which is a material development in NSA implementation and enforcement.",
+          "summary": "A Texas judge has vacated additional portions of the No Surprises Act through litigation, though the excerpt does not specify which sections were vacated, the judge's name, court name, or the specific legal reasoning. This ruling represents a significant development in NSA enforcement as it removes regulatory protections or requirements that had been implemented under the federal law. The decision affects all parties relying on those vacated provisions, including insurers, healthcare providers, and patients, and creates uncertainty about which No Surprises Act protections remain enforceable in affected jurisdictions. Revenue-cycle teams must monitor which operational and billing requirements remain valid under the law and adjust compliance strategies accordingly.",
+          "also": []
+        }
+      ]
+    },
+    {
+      "name": "Payer Litigation & Enforcement",
+      "items": [
+        {
+          "title": "Humana and Cigna Accused of Tracking What You Search for Inside Your Private Health Insurance Account - All About Cookies",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5UT3p3NGlWNlJ3d05nVmRvSHlGSDVJVEVoeUFtR0FLaWxkbmhEbldBSXdmQThLWW9mTDFoWFdGdVM1eHRlbmZkTG1tTnQ2LWhKYnhRSWFWVFNCQ2ZJOUxWcVpqTy1wR3hKM1dOOUREUUViZVJmM2ZRaw?oc=5",
+          "source": "All About Cookies",
+          "published": "2026-12-25T14:33:08+00:00",
+          "published_display": "Dec 25, 2026",
+          "score": 0.72,
+          "reason": "This reports allegations of privacy/data tracking violations by two major payers (Humana and Cigna), which constitutes potential regulatory enforcement and litigation exposure for these insurers, though the excerpt does not confirm an actual lawsuit or enforcement action has been filed.",
+          "summary": "Humana and Cigna are accused of tracking user search activity within their private health insurance member portals through cookie technology, according to reporting from All About Cookies. The allegation suggests the payers may be collecting behavioral data on members' in-portal activities without clear disclosure or consent. While the excerpt does not specify formal litigation or regulatory action details, enforcement agencies or members could pursue claims related to privacy violations, data misuse, or breach of fiduciary duties. This matters for revenue-cycle teams because privacy violations and data-tracking litigation against payers can affect operational trust, regulatory scrutiny of payer practices, and potentially impact contracting relationships with providers.",
+          "also": []
+        }
+      ]
+    }
+  ]
+}
