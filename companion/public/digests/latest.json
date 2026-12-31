@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-30T13:03:19.400198+00:00",
+  "generated_at": "2026-12-31T13:02:44.258268+00:00",
   "topic_count": 2,
-  "item_count": 2,
+  "item_count": 3,
   "topics": [
     {
       "name": "No Surprises Act Litigation",
       "items": [
         {
-          "title": "Texas Judge Vacates Additional Parts Of The No Surprises Act - Legal 500",
-          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQeDhZSHFZMVFFZjNTUEJQN0FhVjNrMnphR01DQTJEcGlsNDVSM2MzM3JsWm1DdXBGcWwzdXRjX0I1Y1lwRUJSZkR5dkV6UHRRU241T2NFaElRZ3lUb3dsWGd2WHJqNm5RM0pDUEk1Mm9xbkJhNlRpQjdQNlhBOTJNSFc0RXRBdVZ1YlBoeE9YX3Utb01LTzhyQjBoYmlJMFlaSE9KV08yX0ZUUlRQZFJhcEQ3bTJTQVllTFFrUTJtdFpBaFFfU2ctNmJPdnZIbG9nQ1NIc2Z2cDJTV1NxeGMyenRR?oc=5",
+          "title": "Departments Release Update On No Surprises Act Independent Dispute Resolution Process - Legal 500",
+          "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQeVd5SHZWREpoUGhLX2VHTC1IMXJmZFNDYUVyamlkWnVvUmgtTGhHT3hpMmx2aTRFaHlOc29qVHRabjhCNl9XRXd2ckRvRlRTcFdCZXV0TmhZQ0FZOU8ybnBGUVNSWlZqVU80TnVIOHE3NUpzYUFNUENGc2lCNHFUQm55ZXY4OTdpM0FOV2ZacTAwam9qZTNoM3VCNzhSckVhY0JGc3VlSGJmd3I5b1N6QXdTdVRCa3lYOXZ1eG91aE5IMnh3WjYyM2hEMXhYX2FINF9oWUdrdkM3Z0pVdjdGMGI5VTEtLVY0c3hHd1NFZHRLX1F4aHZSaElrQnNKbkpEQXdB?oc=5",
           "source": "Legal 500",
-          "published": "2026-12-28T20:56:31+00:00",
-          "published_display": "Dec 28, 2026",
-          "score": 0.95,
-          "reason": "This item directly concerns federal litigation affecting the No Surprises Act, specifically a court ruling that vacates portions of the law, which is a material development in NSA implementation and enforcement.",
-          "summary": "A Texas judge has vacated additional portions of the No Surprises Act through litigation, though the excerpt does not specify which sections were vacated, the judge's name, court name, or the specific legal reasoning. This ruling represents a significant development in NSA enforcement as it removes regulatory protections or requirements that had been implemented under the federal law. The decision affects all parties relying on those vacated provisions, including insurers, healthcare providers, and patients, and creates uncertainty about which No Surprises Act protections remain enforceable in affected jurisdictions. Revenue-cycle teams must monitor which operational and billing requirements remain valid under the law and adjust compliance strategies accordingly.",
+          "published": "2026-12-30T00:03:19+00:00",
+          "published_display": "Dec 30, 2026",
+          "score": 0.85,
+          "reason": "The item directly addresses updates to the Independent Dispute Resolution (IDR) process, which is a core component of No Surprises Act implementation and a key mechanism affecting revenue-cycle operations.",
+          "summary": "The Departments (HHS/CMS/DOL/Treasury) released an update regarding the Independent Dispute Resolution process under the No Surprises Act. The IDR process is the federal mechanism for resolving payment disputes between insurers and out-of-network providers when surprise bills exceed the qualifying payment amount threshold. This update affects how healthcare organizations handle billing disputes and appeals for out-of-network claims, making it directly relevant to revenue-cycle teams managing IDR submissions and dispute resolutions. The specifics of what changed in this update are not detailed in the excerpt provided, but announcements regarding IDR process modifications typically impact operational procedures, timelines, and documentation requirements for revenue-cycle staff.",
           "also": []
         }
       ]
@@ -23,14 +23,31 @@
       "name": "Payer Litigation & Enforcement",
       "items": [
         {
-          "title": "Humana and Cigna Accused of Tracking What You Search for Inside Your Private Health Insurance Account - All About Cookies",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5UT3p3NGlWNlJ3d05nVmRvSHlGSDVJVEVoeUFtR0FLaWxkbmhEbldBSXdmQThLWW9mTDFoWFdGdVM1eHRlbmZkTG1tTnQ2LWhKYnhRSWFWVFNCQ2ZJOUxWcVpqTy1wR3hKM1dOOUREUUViZVJmM2ZRaw?oc=5",
-          "source": "All About Cookies",
-          "published": "2026-12-25T14:33:08+00:00",
-          "published_display": "Dec 25, 2026",
+          "title": "<a href=\"https://www.fiercehealthcare.com/payers/alignment-healthcare-sues-cms-over-its-2027-medicare-advantage-star-ratings\" hreflang=\"en\">Blue Shield of California sues CMS to challenge 2027 Medicare Advantage star ratings</a>",
+          "url": "https://www.fiercehealthcare.com/payers/alignment-healthcare-sues-cms-over-its-2027-medicare-advantage-star-ratings",
+          "source": "Fierce Healthcare",
+          "published": null,
+          "published_display": "undated",
+          "score": 0.92,
+          "reason": "This is a direct payer litigation case against a federal regulator (CMS) involving Medicare Advantage sanctions/ratings, which is explicitly within the topic's scope of payer enforcement and regulatory actions.",
+          "summary": "Blue Shield of California filed a lawsuit against CMS challenging the methodology and calculations used to determine its 2027 Medicare Advantage star ratings. Star ratings directly impact payer revenue, quality bonuses, and enrollment, making this litigation significant for plans' financial performance and regulatory compliance. This lawsuit reflects growing payer pushback against CMS rating formulas and joins other similar challenges from health plans contesting their ratings. For revenue-cycle teams, adverse star ratings can affect capitated payments and bonus eligibility, making litigation outcomes material to financial planning and payer profitability.",
+          "also": [
+            {
+              "title": "Medicare Advantage Star Ratings Spark Lawsuits Worth Billions - Bloomberg Law News",
+              "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbkdFX3phTzVjQXVGdjBEek1iYmx4TnRfNDRJTDd2VGlxZFpRZEg3WWFZbXF3bVR4ME1LT3RBdUNNY3BYUFVZYm9YcnRHT2ctUEhFRHczaW91TVJzdVg2MHVKUXpjaXM1OTFLbXNNQ01PTFdZaldRSnI5SVB0MnRFLVRyUTRucjhITE13dmxYdzJtendlaU5kcERCS0tEQXhUUS1WWWlSYTE1X2pndy1rRWlJa0lWUQ?oc=5",
+              "source": "Bloomberg Law News"
+            }
+          ]
+        },
+        {
+          "title": "2026 Top 5 Health Stories: Medicare agents struggle; lawsuits pile up - InsuranceNewsNet",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVFRTaXVYVk9tZlJ0R0ItUDg2TFE4LXpvUk40MlMtaFY0M25JRWx5NDNTR2Facm1lSmZYc1ZwY1dmZEcybXBlTm1reGt2RDVCMWtOYmpJblVQOVNjUkJrSHdFNDE0ZW52VHYwTGtVNDgzQzdfVm9GbHBUN2xBQmUyWUNEcVBRVnlucGZWTUE0dmVCNEwzbEdvaFpaNFd3dkJpU2RZSlhRem00V1E?oc=5",
+          "source": "InsuranceNewsNet",
+          "published": "2026-12-31T11:04:44+00:00",
+          "published_display": "Dec 31, 2026",
           "score": 0.72,
-          "reason": "This reports allegations of privacy/data tracking violations by two major payers (Humana and Cigna), which constitutes potential regulatory enforcement and litigation exposure for these insurers, though the excerpt does not confirm an actual lawsuit or enforcement action has been filed.",
-          "summary": "Humana and Cigna are accused of tracking user search activity within their private health insurance member portals through cookie technology, according to reporting from All About Cookies. The allegation suggests the payers may be collecting behavioral data on members' in-portal activities without clear disclosure or consent. While the excerpt does not specify formal litigation or regulatory action details, enforcement agencies or members could pursue claims related to privacy violations, data misuse, or breach of fiduciary duties. This matters for revenue-cycle teams because privacy violations and data-tracking litigation against payers can affect operational trust, regulatory scrutiny of payer practices, and potentially impact contracting relationships with providers.",
+          "reason": "The article references payer lawsuits piling up as a top 2026 health story, indicating coverage of litigation against insurers, though the excerpt alone does not provide specific case details, defendants, claims, or outcomes needed for revenue-cycle impact assessment.",
+          "summary": "InsuranceNewsNet identified lawsuits against health insurers as one of the top five health stories expected in 2026, alongside challenges facing Medicare agents in the market. While the headline signals increased litigation activity affecting payers, the excerpt does not specify which payers face suits, the nature of claims (e.g., claims denial, downcoding, fiduciary breaches), case names, defendants, or potential financial/operational impacts. Revenue-cycle teams should monitor this developing story for specific lawsuit details that could affect claims processing, payer negotiations, and payment practices.",
           "also": []
         }
       ]
