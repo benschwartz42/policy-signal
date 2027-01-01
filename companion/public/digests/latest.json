@@ -1,53 +1,31 @@
 {
-  "generated_at": "2026-12-31T13:02:44.258268+00:00",
-  "topic_count": 2,
-  "item_count": 3,
+  "generated_at": "2027-01-01T13:03:05.800041+00:00",
+  "topic_count": 1,
+  "item_count": 2,
   "topics": [
-    {
-      "name": "No Surprises Act Litigation",
-      "items": [
-        {
-          "title": "Departments Release Update On No Surprises Act Independent Dispute Resolution Process - Legal 500",
-          "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQeVd5SHZWREpoUGhLX2VHTC1IMXJmZFNDYUVyamlkWnVvUmgtTGhHT3hpMmx2aTRFaHlOc29qVHRabjhCNl9XRXd2ckRvRlRTcFdCZXV0TmhZQ0FZOU8ybnBGUVNSWlZqVU80TnVIOHE3NUpzYUFNUENGc2lCNHFUQm55ZXY4OTdpM0FOV2ZacTAwam9qZTNoM3VCNzhSckVhY0JGc3VlSGJmd3I5b1N6QXdTdVRCa3lYOXZ1eG91aE5IMnh3WjYyM2hEMXhYX2FINF9oWUdrdkM3Z0pVdjdGMGI5VTEtLVY0c3hHd1NFZHRLX1F4aHZSaElrQnNKbkpEQXdB?oc=5",
-          "source": "Legal 500",
-          "published": "2026-12-30T00:03:19+00:00",
-          "published_display": "Dec 30, 2026",
-          "score": 0.85,
-          "reason": "The item directly addresses updates to the Independent Dispute Resolution (IDR) process, which is a core component of No Surprises Act implementation and a key mechanism affecting revenue-cycle operations.",
-          "summary": "The Departments (HHS/CMS/DOL/Treasury) released an update regarding the Independent Dispute Resolution process under the No Surprises Act. The IDR process is the federal mechanism for resolving payment disputes between insurers and out-of-network providers when surprise bills exceed the qualifying payment amount threshold. This update affects how healthcare organizations handle billing disputes and appeals for out-of-network claims, making it directly relevant to revenue-cycle teams managing IDR submissions and dispute resolutions. The specifics of what changed in this update are not detailed in the excerpt provided, but announcements regarding IDR process modifications typically impact operational procedures, timelines, and documentation requirements for revenue-cycle staff.",
-          "also": []
-        }
-      ]
-    },
     {
       "name": "Payer Litigation & Enforcement",
       "items": [
         {
-          "title": "<a href=\"https://www.fiercehealthcare.com/payers/alignment-healthcare-sues-cms-over-its-2027-medicare-advantage-star-ratings\" hreflang=\"en\">Blue Shield of California sues CMS to challenge 2027 Medicare Advantage star ratings</a>",
-          "url": "https://www.fiercehealthcare.com/payers/alignment-healthcare-sues-cms-over-its-2027-medicare-advantage-star-ratings",
-          "source": "Fierce Healthcare",
-          "published": null,
-          "published_display": "undated",
-          "score": 0.92,
-          "reason": "This is a direct payer litigation case against a federal regulator (CMS) involving Medicare Advantage sanctions/ratings, which is explicitly within the topic's scope of payer enforcement and regulatory actions.",
-          "summary": "Blue Shield of California filed a lawsuit against CMS challenging the methodology and calculations used to determine its 2027 Medicare Advantage star ratings. Star ratings directly impact payer revenue, quality bonuses, and enrollment, making this litigation significant for plans' financial performance and regulatory compliance. This lawsuit reflects growing payer pushback against CMS rating formulas and joins other similar challenges from health plans contesting their ratings. For revenue-cycle teams, adverse star ratings can affect capitated payments and bonus eligibility, making litigation outcomes material to financial planning and payer profitability.",
-          "also": [
-            {
-              "title": "Medicare Advantage Star Ratings Spark Lawsuits Worth Billions - Bloomberg Law News",
-              "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbkdFX3phTzVjQXVGdjBEek1iYmx4TnRfNDRJTDd2VGlxZFpRZEg3WWFZbXF3bVR4ME1LT3RBdUNNY3BYUFVZYm9YcnRHT2ctUEhFRHczaW91TVJzdVg2MHVKUXpjaXM1OTFLbXNNQ01PTFdZaldRSnI5SVB0MnRFLVRyUTRucjhITE13dmxYdzJtendlaU5kcERCS0tEQXhUUS1WWWlSYTE1X2pndy1rRWlJa0lWUQ?oc=5",
-              "source": "Bloomberg Law News"
-            }
-          ]
+          "title": "HMSA Faces Class-Action Lawsuit From Big Island Clinic - Honolulu Civil Beat",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVUtuOUlSLWVtWWtmT3lhb1JzQXRBRjkwZi13VDliQTZ0SVZlaDhUNjllYkJjT1BNUW45NE5aYXFKb051RWRXY1EwMkJRbWUzcHFEWVVKbkdhQkhUOU1VaVFQMzVmTXFjY29TMkthOFJjcmhEeExfcEs3MkNBdTV2WjNiQVpXb3VaazBUMUUtOXdOWTA?oc=5",
+          "source": "Honolulu Civil Beat",
+          "published": "2026-12-31T23:50:42+00:00",
+          "published_display": "Dec 31, 2026",
+          "score": 0.85,
+          "reason": "This reports a class-action lawsuit filed against HMSA (Hawaii Medical Service Association), a health insurer, which directly falls within the payer litigation category defined in the rubric.",
+          "summary": "HMSA, a Hawaii-based health insurer, is facing a class-action lawsuit filed by a Big Island clinic. While the excerpt does not specify the claims, allegations, damages sought, or expected timeline, the lawsuit represents litigation against a payer entity that would be of direct interest to revenue-cycle teams managing claims and reimbursement relationships with HMSA. The outcome could affect payment practices, claim adjudication, or provider contract terms for healthcare organizations operating in Hawaii.",
+          "also": []
         },
         {
-          "title": "2026 Top 5 Health Stories: Medicare agents struggle; lawsuits pile up - InsuranceNewsNet",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVFRTaXVYVk9tZlJ0R0ItUDg2TFE4LXpvUk40MlMtaFY0M25JRWx5NDNTR2Facm1lSmZYc1ZwY1dmZEcybXBlTm1reGt2RDVCMWtOYmpJblVQOVNjUkJrSHdFNDE0ZW52VHYwTGtVNDgzQzdfVm9GbHBUN2xBQmUyWUNEcVBRVnlucGZWTUE0dmVCNEwzbEdvaFpaNFd3dkJpU2RZSlhRem00V1E?oc=5",
-          "source": "InsuranceNewsNet",
-          "published": "2026-12-31T11:04:44+00:00",
+          "title": "Taxpayers paid Medicare Advantage insurers in full for veterans who didn't use Medicare once all year - Fortune",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPS1hVR1pkaURNa0R0ZUJSTXh6eGRqYjc3bUhGaFBIRWhQTThfdk5semJaczVKcFgxTzkzNXRtUDZNaTRMZXhra1FZWk9iMHFyV0VlUGJRUy1kSnA5Y3FjNDlnT2RqY2dRRzdnTHhHRHdLdmNaLXlhYzR1bWVPMTlyVm5EcTFLZUh3?oc=5",
+          "source": "Fortune",
+          "published": "2026-12-31T15:11:00+00:00",
           "published_display": "Dec 31, 2026",
           "score": 0.72,
-          "reason": "The article references payer lawsuits piling up as a top 2026 health story, indicating coverage of litigation against insurers, though the excerpt alone does not provide specific case details, defendants, claims, or outcomes needed for revenue-cycle impact assessment.",
-          "summary": "InsuranceNewsNet identified lawsuits against health insurers as one of the top five health stories expected in 2026, alongside challenges facing Medicare agents in the market. While the headline signals increased litigation activity affecting payers, the excerpt does not specify which payers face suits, the nature of claims (e.g., claims denial, downcoding, fiduciary breaches), case names, defendants, or potential financial/operational impacts. Revenue-cycle teams should monitor this developing story for specific lawsuit details that could affect claims processing, payer negotiations, and payment practices.",
+          "reason": "This item reports a potential enforcement/regulatory issue involving Medicare Advantage insurers receiving full capitated payments for beneficiaries who did not use Medicare services, which falls within CMS enforcement and payer sanctions related to Medicare Advantage program integrity.",
+          "summary": "Fortune reports that Medicare Advantage insurers received full capitated payments from taxpayers for veterans who did not use Medicare services during an entire year, raising questions about program overpayment and potential waste. The issue centers on Medicare Advantage plans being paid in full regardless of actual utilization by enrolled beneficiaries, which may trigger CMS audit and enforcement scrutiny. This affects revenue-cycle operations at MA insurers and raises compliance risks around capitation payment retention when members do not access covered services, potentially prompting regulatory action or recoupment demands from CMS.",
           "also": []
         }
       ]

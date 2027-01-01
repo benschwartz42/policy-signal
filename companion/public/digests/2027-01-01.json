@@ -1,0 +1,34 @@
+{
+  "generated_at": "2027-01-01T13:03:05.800041+00:00",
+  "topic_count": 1,
+  "item_count": 2,
+  "topics": [
+    {
+      "name": "Payer Litigation & Enforcement",
+      "items": [
+        {
+          "title": "HMSA Faces Class-Action Lawsuit From Big Island Clinic - Honolulu Civil Beat",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVUtuOUlSLWVtWWtmT3lhb1JzQXRBRjkwZi13VDliQTZ0SVZlaDhUNjllYkJjT1BNUW45NE5aYXFKb051RWRXY1EwMkJRbWUzcHFEWVVKbkdhQkhUOU1VaVFQMzVmTXFjY29TMkthOFJjcmhEeExfcEs3MkNBdTV2WjNiQVpXb3VaazBUMUUtOXdOWTA?oc=5",
+          "source": "Honolulu Civil Beat",
+          "published": "2026-12-31T23:50:42+00:00",
+          "published_display": "Dec 31, 2026",
+          "score": 0.85,
+          "reason": "This reports a class-action lawsuit filed against HMSA (Hawaii Medical Service Association), a health insurer, which directly falls within the payer litigation category defined in the rubric.",
+          "summary": "HMSA, a Hawaii-based health insurer, is facing a class-action lawsuit filed by a Big Island clinic. While the excerpt does not specify the claims, allegations, damages sought, or expected timeline, the lawsuit represents litigation against a payer entity that would be of direct interest to revenue-cycle teams managing claims and reimbursement relationships with HMSA. The outcome could affect payment practices, claim adjudication, or provider contract terms for healthcare organizations operating in Hawaii.",
+          "also": []
+        },
+        {
+          "title": "Taxpayers paid Medicare Advantage insurers in full for veterans who didn't use Medicare once all year - Fortune",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPS1hVR1pkaURNa0R0ZUJSTXh6eGRqYjc3bUhGaFBIRWhQTThfdk5semJaczVKcFgxTzkzNXRtUDZNaTRMZXhra1FZWk9iMHFyV0VlUGJRUy1kSnA5Y3FjNDlnT2RqY2dRRzdnTHhHRHdLdmNaLXlhYzR1bWVPMTlyVm5EcTFLZUh3?oc=5",
+          "source": "Fortune",
+          "published": "2026-12-31T15:11:00+00:00",
+          "published_display": "Dec 31, 2026",
+          "score": 0.72,
+          "reason": "This item reports a potential enforcement/regulatory issue involving Medicare Advantage insurers receiving full capitated payments for beneficiaries who did not use Medicare services, which falls within CMS enforcement and payer sanctions related to Medicare Advantage program integrity.",
+          "summary": "Fortune reports that Medicare Advantage insurers received full capitated payments from taxpayers for veterans who did not use Medicare services during an entire year, raising questions about program overpayment and potential waste. The issue centers on Medicare Advantage plans being paid in full regardless of actual utilization by enrolled beneficiaries, which may trigger CMS audit and enforcement scrutiny. This affects revenue-cycle operations at MA insurers and raises compliance risks around capitation payment retention when members do not access covered services, potentially prompting regulatory action or recoupment demands from CMS.",
+          "also": []
+        }
+      ]
+    }
+  ]
+}
